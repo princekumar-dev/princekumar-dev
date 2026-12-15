@@ -79,15 +79,18 @@ function renderCard(t, p, i, grid) {
   /* Pixel-rasterized project title (auto-scaled to never overlap the 01..06 box) + kicker + index chip */
   const titleGrid = grid.texts[p.slug];
   const titleX = L + 46;
-  const maxTitleW = R - 28 - 8 - titleX; // 178px clear of index box
+  const isFlagship = i === 0;
+  const badgeW = isFlagship ? 66 : 28;
+  const badgeText = isFlagship ? "★ 01" : String(i + 1).padStart(2, "0");
+  const maxTitleW = R - badgeW - 8 - titleX;
   const titleCell = Math.min(2, Math.floor((maxTitleW / titleGrid.cols) * 20) / 20);
   const titleY = 18 + Math.round((20 - titleGrid.rows * titleCell) / 2);
   parts.push(
     gridRects(titleGrid, titleX, titleY, titleCell, t.ink, { delay: (c, r) => 0.03 * i + (c + r) * 0.005 }),
     `<text class="k" x="${titleX}" y="52" font-size="9" letter-spacing="1.05" fill="${t.accentText}">${esc(p.kicker)}</text>`,
-    `<path d="${framePath(R - 28, 18, 28, 20, 1, 2)}" fill="${t.panelEdge}"/>`,
-    `<path d="${framePath(R - 27, 19, 26, 18, 1, 2)}" fill="${t.panel}"/>`,
-    `<text class="k" x="${R - 14}" y="31" text-anchor="middle" font-size="9" letter-spacing="0.8" fill="${t.muted}">${String(i + 1).padStart(2, "0")}</text>`,
+    `<path d="${framePath(R - badgeW, 18, badgeW, 20, 1, 2)}" fill="${isFlagship ? a : t.panelEdge}"/>`,
+    `<path d="${framePath(R - badgeW + 1, 19, badgeW - 2, 18, 1, 2)}" fill="${isFlagship ? a : t.panel}" opacity="${isFlagship ? (t.key === "dark" ? "0.28" : "0.14") : "1"}"/>`,
+    `<text class="k" x="${R - badgeW / 2}" y="31" text-anchor="middle" font-size="9" letter-spacing="0.8" fill="${isFlagship ? t.accentText : t.muted}">${badgeText}</text>`,
   );
 
   parts.push(pixelRule(t, L, 68, USABLE));

@@ -138,6 +138,12 @@ function buildCard(t) {
       panelBox(t, x, BAND1_Y, pw, BAND1_H),
       `<rect x="${x + 8}" y="${BAND1_Y + 2}" width="${pw - 16}" height="3" fill="${col}" opacity="0.9"/>`,
       eyebrow(t, x + 12, BAND1_Y + 23, s.label, col),
+      ...(i === 0
+        ? [
+            `<rect x="${x + 12}" y="${BAND1_Y + 16}" width="7" height="7" fill="${t.accent}">` +
+              `<animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/></rect>`,
+          ]
+        : []),
     );
     const num = digitRects(g.digits, s.value, x + 12, BAND1_Y + 35, 2.2, t.ink, {
       gap: 3,
@@ -182,8 +188,12 @@ function buildCard(t) {
         const fill = isPeak ? t.accent : t.muted;
         const op = isPeak ? (0.65 + 0.35 * (s / maxSegs)).toFixed(2) : (0.35 + 0.45 * (m.value / peak)).toFixed(2);
         const delay = (0.04 * i + 0.03 * s).toFixed(2);
+        const pulse =
+          isPeak && s >= segs - 2
+            ? `<animate attributeName="opacity" values="0.95;0.45;0.95" dur="2.2s" begin="${(s * 0.25).toFixed(2)}s" repeatCount="indefinite"/>`
+            : "";
         parts.push(
-          `<rect x="${bx}" y="${sy}" width="${barW}" height="${segH}" fill="${fill}" opacity="${op}" class="px" style="animation-delay:${delay}s"/>`,
+          `<rect x="${bx}" y="${sy}" width="${barW}" height="${segH}" fill="${fill}" opacity="${op}" class="px" style="animation-delay:${delay}s">${pulse}</rect>`,
         );
       }
     }

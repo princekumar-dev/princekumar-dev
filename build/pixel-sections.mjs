@@ -102,3 +102,27 @@ ${cardStyle()}
 }
 
 dualWrite("connect", buildConnect);
+
+function buildStatus(t) {
+  const W = 864;
+  const H = 44;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Status: President at Microsoft AI Club, building LLM and data apps, open to 2026 internships">
+  <style>
+${cardStyle()}
+  </style>
+  <path d="${framePath(2, 3, W - 2, H - 3, 1, 2)}" fill="${t.shadow[0]}" opacity="${t.shadow[1]}"/>
+  <path d="${framePath(0, 0, W - 2, H - 3, 1, 2)}" fill="${t.panelEdge}"/>
+  <path d="${framePath(2, 2, W - 6, H - 7, 1, 2)}" fill="${t.panel}"/>
+  <rect x="16" y="17" width="8" height="8" fill="${t.accent}">
+    <animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <text class="k" x="34" y="25" font-size="10" letter-spacing="1" fill="${t.accentText}">NOW:</text>
+  <text class="b" x="78" y="25.5" font-size="13" fill="${t.ink}">President @ Microsoft AI Club · Building LLM &amp; data apps · Open to 2026 internships</text>
+  <rect x="652" y="16" width="7" height="11" fill="${t.accent}">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
+`;
+}
+
+dualWrite("status", buildStatus);
