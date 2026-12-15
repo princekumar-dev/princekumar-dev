@@ -6,7 +6,12 @@
   </picture>
 
   <p>
-    <sub><a href="#about">01 · ABOUT</a> &nbsp;·&nbsp; <a href="#projects">02 · PROJECTS</a> &nbsp;·&nbsp; <a href="#stack">03 · STACK</a> &nbsp;·&nbsp; <a href="#experience">04 · EXPERIENCE</a> &nbsp;·&nbsp; <a href="#analytics">05 · ANALYTICS</a> &nbsp;·&nbsp; <a href="#connect">06 · CONNECT</a></sub>
+    <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-about.svg?v=5" /><img src="./assets/nav-about.light.svg?v=5" height="24" alt="01 ABOUT" /></picture></a>
+    <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-projects.svg?v=5" /><img src="./assets/nav-projects.light.svg?v=5" height="24" alt="02 PROJECTS" /></picture></a>
+    <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-stack.svg?v=5" /><img src="./assets/nav-stack.light.svg?v=5" height="24" alt="03 STACK" /></picture></a>
+    <a href="#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-experience.svg?v=5" /><img src="./assets/nav-experience.light.svg?v=5" height="24" alt="04 EXPERIENCE" /></picture></a>
+    <a href="#analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-analytics.svg?v=5" /><img src="./assets/nav-analytics.light.svg?v=5" height="24" alt="05 ANALYTICS" /></picture></a>
+    <a href="#connect"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-connect.svg?v=5" /><img src="./assets/nav-connect.light.svg?v=5" height="24" alt="06 CONNECT" /></picture></a>
   </p>
 
   <picture>

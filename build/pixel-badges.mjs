@@ -152,3 +152,31 @@ ${cardStyle()}
 for (const b of BUTTONS) {
   dualWrite(b.slug, (t) => buildButton(t, b));
 }
+
+const NAV_TABS = [
+  { slug: "nav-about", label: "01 ABOUT" },
+  { slug: "nav-projects", label: "02 PROJECTS" },
+  { slug: "nav-stack", label: "03 STACK" },
+  { slug: "nav-experience", label: "04 EXPERIENCE" },
+  { slug: "nav-analytics", label: "05 ANALYTICS" },
+  { slug: "nav-connect", label: "06 CONNECT" },
+];
+
+function buildNavTab(t, tab) {
+  const H = 24;
+  const W = Math.round(tab.label.length * 7.2 + 28);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(tab.label)}">
+  <style>
+${cardStyle()}
+  </style>
+  <path d="${framePath(0, 0, W, H, 1, 2)}" fill="${t.panelEdge}"/>
+  <path d="${framePath(1, 1, W - 2, H - 2, 1, 2)}" fill="${t.panel}"/>
+  <rect x="8" y="10" width="4" height="4" fill="${t.accent}"/>
+  <text class="k" x="17" y="15.5" font-size="9" letter-spacing="0.4" fill="${t.ink}">${esc(tab.label)}</text>
+</svg>
+`;
+}
+
+for (const tab of NAV_TABS) {
+  dualWrite(tab.slug, (t) => buildNavTab(t, tab));
+}
