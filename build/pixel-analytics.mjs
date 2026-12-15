@@ -137,13 +137,13 @@ function buildCard(t) {
     parts.push(
       panelBox(t, x, BAND1_Y, pw, BAND1_H),
       `<rect x="${x + 8}" y="${BAND1_Y + 2}" width="${pw - 16}" height="3" fill="${col}" opacity="0.9"/>`,
-      eyebrow(t, x + 12, BAND1_Y + 23, s.label, col),
       ...(i === 0
         ? [
             `<rect x="${x + 12}" y="${BAND1_Y + 16}" width="7" height="7" fill="${t.accent}">` +
-              `<animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/></rect>`,
+              `<animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/></rect>` +
+              `<text class="k" x="${x + 26}" y="${BAND1_Y + 23}" font-size="9.5" letter-spacing="1.15" fill="${t.muted}">${esc(s.label)}</text>`,
           ]
-        : []),
+        : [eyebrow(t, x + 12, BAND1_Y + 23, s.label, col)]),
     );
     const num = digitRects(g.digits, s.value, x + 12, BAND1_Y + 35, 2.2, t.ink, {
       gap: 3,
@@ -151,7 +151,7 @@ function buildCard(t) {
     });
     parts.push(
       num.parts,
-      `<text class="k" x="${x + 12}" y="${BAND1_Y + BAND1_H - 11}" font-size="8.5" letter-spacing="0.3" fill="${t.muted}">${esc(s.sub)}</text>`,
+      `<text class="k" x="${x + 12}" y="${BAND1_Y + BAND1_H - 11}" font-size="7.5" letter-spacing="0.2" fill="${t.muted}">${esc(s.sub)}</text>`,
     );
     x += pw + GAP;
   });
@@ -188,10 +188,9 @@ function buildCard(t) {
         const fill = isPeak ? t.accent : t.muted;
         const op = isPeak ? (0.65 + 0.35 * (s / maxSegs)).toFixed(2) : (0.35 + 0.45 * (m.value / peak)).toFixed(2);
         const delay = (0.04 * i + 0.03 * s).toFixed(2);
-        const pulse =
-          isPeak && s >= segs - 2
-            ? `<animate attributeName="opacity" values="0.95;0.45;0.95" dur="2.2s" begin="${(s * 0.25).toFixed(2)}s" repeatCount="indefinite"/>`
-            : "";
+        const pulse = isPeak
+          ? `<animate attributeName="opacity" values="0.95;0.35;0.95" dur="2.0s" begin="${(s * 0.14).toFixed(2)}s" repeatCount="indefinite"/>`
+          : "";
         parts.push(
           `<rect x="${bx}" y="${sy}" width="${barW}" height="${segH}" fill="${fill}" opacity="${op}" class="px" style="animation-delay:${delay}s">${pulse}</rect>`,
         );
@@ -278,8 +277,8 @@ spliceREADME(
   `<!-- analytics:begin -->\n` +
     `<div align="center">\n\n` +
     `  <picture>\n` +
-    `    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg" />\n` +
-    `    <img src="./assets/analytics.light.svg" width="${W}" alt="${esc(ANALYTICS.alt)}" />\n` +
+    `    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=6" />\n` +
+    `    <img src="./assets/analytics.light.svg?v=6" width="760" alt="${esc(ANALYTICS.alt)}" />\n` +
     `  </picture>\n\n` +
     `</div>\n` +
     `<!-- analytics:end -->`,

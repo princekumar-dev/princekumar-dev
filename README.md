@@ -129,8 +129,8 @@
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=4" />
-    <img src="./assets/analytics.light.svg?v=4" width="760" alt="GitHub analytics — 887 contributions across 95 active days, 868 commits, 46 repositories, and the last twelve months of activity peaking in August" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=6" />
+    <img src="./assets/analytics.light.svg?v=6" width="760" alt="GitHub analytics — 887 contributions across 95 active days, 868 commits, 46 repositories, and the last twelve months of activity peaking in August" />
   </picture>
 
 </div>
