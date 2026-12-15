@@ -10,7 +10,7 @@ export const HEADER = {
   EYEBROW: "B.TECH · AI &amp; DATA SCIENCE",
   EYEBROW_PLAIN: "B.TECH · AI & DATA SCIENCE",
   NAME: "Prince R",
-  TAGLINE: "Third-year undergrad. I build full-stack apps — and ship what I learn.",
+  TAGLINE: "Third-year undergrad. I learn by building — and ship what I learn.",
   CHIPS: ["TypeScript", "React", "Python", "AI / ML"],
   ENGRAVING: "AI · DS",
 };

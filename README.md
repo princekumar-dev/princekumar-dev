@@ -15,8 +15,8 @@
   </p>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg?v=5" />
-    <img src="./assets/header.light.svg?v=5" width="100%" alt="Prince R — third-year B.Tech student in Artificial Intelligence and Data Science" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg?v=6" />
+    <img src="./assets/header.light.svg?v=6" width="100%" alt="Prince R — third-year B.Tech student in Artificial Intelligence and Data Science" />
   </picture>
 
   <br/><br/>
