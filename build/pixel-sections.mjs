@@ -1,6 +1,8 @@
-/* Pixelated README section headers + Let's Connect card — ensures every
- * visible heading, subtitle, and prose block in README.md renders in crisp,
- * readable pixel typography (Silkscreen + Pixelify Sans) in both themes.
+/* Terminal-log based pixel-art README chrome:
+ *   - intro.svg/.light.svg: 3-line boot console with character-stepped typing
+ *   - sec-*.svg/.light.svg: command-prompt + [OK] output log headers per section
+ *   - status.svg/.light.svg: live tail-style status stream
+ *   - connect.svg/.light.svg: terminal-styled Let's Connect card
  *
  *   node build/pixel-sections.mjs
  */
@@ -16,60 +18,155 @@ import {
 const SECTIONS = [
   {
     slug: "sec-about",
-    title: "01 · ABOUT",
+    cmd: "cat ./01_about.md",
+    tag: "[OK]",
     sub: "Third year, still curious, already shipping.",
-    color: "#CC785C",
   },
   {
     slug: "sec-projects",
-    title: "02 · FEATURED PROJECTS",
-    sub: "Things I built for campus and beyond — five of them live.",
-    color: "#CC785C",
+    cmd: "ls -la ./02_projects/ --featured",
+    tag: "[OK]",
+    sub: "6 builds · 5 live · flagship: campus-serve",
   },
   {
     slug: "sec-stack",
-    title: "03 · TECH STACK",
-    sub: "What I'm learning on — chosen for shipping, not for resumes.",
-    color: "#CC785C",
+    cmd: "pkg --list ./03_stack.json",
+    tag: "[OK]",
+    sub: "21 pixel modules · chosen for shipping, not resumes.",
   },
   {
     slug: "sec-experience",
-    title: "04 · EXPERIENCE",
-    sub: "Four roles, three internships, one club — newest first.",
-    color: "#CC785C",
+    cmd: "git log --oneline ./04_experience",
+    tag: "[OK]",
+    sub: "4 roles · 3 internships · 1 club — newest first.",
   },
   {
     slug: "sec-analytics",
-    title: "05 · GITHUB ANALYTICS",
-    sub: "The graph doesn't lie.",
-    color: "#CC785C",
+    cmd: "gh stats --year=2026 ./05_analytics",
+    tag: "[OK]",
+    sub: "887 contributions · 95 active days · peak AUG (179).",
   },
   {
     slug: "sec-connect",
-    title: "06 · LET'S CONNECT",
-    sub: "Open to internships, collaborations, and strong opinions about tabs vs. spaces.",
-    color: "#CC785C",
+    cmd: "ping prince55833kumar@gmail.com",
+    tag: "[OPEN]",
+    sub: "Open to internships, collaborations & tabs vs. spaces.",
   },
 ];
 
-function buildSection(t, s) {
+/* CSS clip-path typing animation helper (steps-based, falls back visible) */
+const TYPE_CSS = `
+      @keyframes type-w{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .tw{transform-box:fill-box;transform-origin:left center;animation:type-w var(--dur,1s) steps(var(--steps,24),end) var(--del,0s) both}
+      @media (prefers-reduced-motion:reduce){.tw{animation:none}}`;
+
+function buildIntro(t) {
   const W = 864;
-  const H = 64;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${s.title} — ${s.sub}`)}">
+  const H = 104;
+  const promptCol = t.accentText;
+  const okCol = t.accent;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Terminal boot sequence for Prince R portfolio">
+  <defs>
+    <clipPath id="in-l1-${t.key}"><rect class="tw" style="--dur:.75s;--steps:38;--del:.05s" x="18" y="34" width="660" height="20"/></clipPath>
+    <clipPath id="in-l2-${t.key}"><rect class="tw" style="--dur:.55s;--steps:34;--del:.85s" x="18" y="56" width="760" height="20"/></clipPath>
+    <clipPath id="in-l3-${t.key}"><rect class="tw" style="--dur:.55s;--steps:30;--del:1.45s" x="18" y="78" width="760" height="20"/></clipPath>
+  </defs>
   <style>
 ${cardStyle()}
+${TYPE_CSS}
   </style>
-  <rect x="4" y="10" width="8" height="8" fill="${s.color}"/>
-  <rect x="4" y="20" width="8" height="8" fill="${s.color}" opacity="0.45"/>
-  <text class="k" x="22" y="25" font-size="16" letter-spacing="1.4" fill="${t.ink}">${esc(s.title)}</text>
-  <text class="b" x="22" y="48" font-size="13.5" fill="${t.muted}">${esc(s.sub)}</text>
-  ${pixelRule(t, 4, 58, W - 8)}
+  <path d="${framePath(2, 3, W - 2, H - 3, 1, 2)}" fill="${t.shadow[0]}" opacity="${t.shadow[1]}"/>
+  <path d="${framePath(0, 0, W - 2, H - 3, 1, 2)}" fill="${t.panelEdge}"/>
+  <path d="${framePath(2, 2, W - 6, H - 7, 1, 2)}" fill="${t.card}"/>
+
+  <!-- Terminal title bar -->
+  <rect x="4" y="4" width="${W - 10}" height="22" fill="${t.panel}"/>
+  <rect x="4" y="25" width="${W - 10}" height="1" fill="${t.panelEdge}"/>
+  <rect x="14" y="12" width="6" height="6" fill="${t.accent}"/>
+  <rect x="24" y="12" width="6" height="6" fill="${t.muted}" opacity="0.65"/>
+  <rect x="34" y="12" width="6" height="6" fill="${t.faint}" opacity="0.75"/>
+  <text class="k" x="50" y="18.5" font-size="9" letter-spacing="0.8" fill="${t.muted}">prince@dev:~/portfolio — zsh</text>
+  <text class="k" x="${W - 18}" y="18.5" text-anchor="end" font-size="8.5" letter-spacing="0.8" fill="${t.accentText}">[ BOOT OK ]</text>
+
+  <!-- Line 1: command typed -->
+  <g clip-path="url(#in-l1-${t.key})">
+    <text class="k" x="18" y="48" font-size="10" fill="${promptCol}">$&gt;</text>
+    <text class="b" x="38" y="48" font-size="13" fill="${t.ink}">./init-profile.sh --user="Prince R" --theme=pixel-mono</text>
+  </g>
+
+  <!-- Line 2: modules loaded -->
+  <g clip-path="url(#in-l2-${t.key})">
+    <text class="k" x="18" y="69" font-size="9.5" fill="${okCol}">[OK]</text>
+    <text class="b" x="52" y="69" font-size="12.5" fill="${t.text}">loaded avatar_92x100.px · modules: [about, projects, stack, exp, analytics]</text>
+  </g>
+
+  <!-- Line 3: ready + cursor -->
+  <g clip-path="url(#in-l3-${t.key})">
+    <text class="k" x="18" y="90" font-size="9.5" fill="${okCol}">[READY]</text>
+    <text class="b" x="76" y="90" font-size="12.5" fill="${t.muted}">streaming interactive portfolio below...</text>
+  </g>
+  <rect x="328" y="80" width="7" height="11" fill="${t.accent}" class="px" style="animation-delay:1.95s">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
 </svg>
 `;
 }
 
-for (const s of SECTIONS) {
-  dualWrite(s.slug, (t) => buildSection(t, s));
+function buildSection(t, s) {
+  const W = 864;
+  const H = 70;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${s.cmd} — ${s.sub}`)}">
+  <defs>
+    <clipPath id="${s.slug}-c-${t.key}"><rect class="tw" style="--dur:.65s;--steps:28;--del:.05s" x="4" y="6" width="${W - 12}" height="24"/></clipPath>
+    <clipPath id="${s.slug}-o-${t.key}"><rect class="tw" style="--dur:.45s;--steps:24;--del:.72s" x="4" y="32" width="${W - 12}" height="22"/></clipPath>
+  </defs>
+  <style>
+${cardStyle()}
+${TYPE_CSS}
+  </style>
+  <rect x="4" y="13" width="8" height="8" fill="${t.accent}">
+    <animate attributeName="opacity" values="1;.35;1" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <g clip-path="url(#${s.slug}-c-${t.key})">
+    <text class="k" x="20" y="22" font-size="11.5" letter-spacing="0.4" fill="${t.accentText}">prince@dev:~$</text>
+    <text class="k" x="148" y="22" font-size="12.5" letter-spacing="0.5" fill="${t.ink}">${esc(s.cmd)}</text>
+  </g>
+  <g clip-path="url(#${s.slug}-o-${t.key})">
+    <text class="k" x="20" y="47" font-size="9.5" fill="${t.accent}">${esc(s.tag)}</text>
+    <text class="b" x="58" y="47" font-size="13" fill="${t.muted}">${esc(s.sub)}</text>
+  </g>
+  ${pixelRule(t, 4, 62, W - 8)}
+</svg>
+`;
+}
+
+function buildStatus(t) {
+  const W = 864;
+  const H = 44;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Status: President at Microsoft AI Club, building LLM and data apps, open to 2026 internships">
+  <defs>
+    <clipPath id="st-c-${t.key}"><rect class="tw" style="--dur:.85s;--steps:44;--del:.15s" x="80" y="10" width="600" height="24"/></clipPath>
+  </defs>
+  <style>
+${cardStyle()}
+${TYPE_CSS}
+  </style>
+  <path d="${framePath(2, 3, W - 2, H - 3, 1, 2)}" fill="${t.shadow[0]}" opacity="${t.shadow[1]}"/>
+  <path d="${framePath(0, 0, W - 2, H - 3, 1, 2)}" fill="${t.panelEdge}"/>
+  <path d="${framePath(2, 2, W - 6, H - 7, 1, 2)}" fill="${t.panel}"/>
+  <rect x="16" y="17" width="8" height="8" fill="${t.accent}">
+    <animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <text class="k" x="34" y="25" font-size="9.5" letter-spacing="0.8" fill="${t.accentText}">LOG:</text>
+  <g clip-path="url(#st-c-${t.key})">
+    <text class="b" x="82" y="25.5" font-size="13" fill="${t.ink}">President @ Microsoft AI Club · Building LLM &amp; data apps · Open to 2026 internships</text>
+  </g>
+  <rect x="656" y="16" width="7" height="11" fill="${t.accent}" class="px" style="animation-delay:1.05s">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
+`;
 }
 
 function buildConnect(t) {
@@ -88,7 +185,7 @@ ${cardStyle()}
   ${cardChrome(t, W, H)}
   ${brackets}
   <rect x="${L}" y="26" width="8" height="8" fill="${t.accent}"/>
-  <text class="k" x="${L + 16}" y="34" font-size="11" letter-spacing="1.1" fill="${t.ink}">WRITE TO ME: PRINCE55833KUMAR@GMAIL.COM</text>
+  <text class="k" x="${L + 16}" y="34" font-size="11" letter-spacing="1.1" fill="${t.ink}">MAILTO: PRINCE55833KUMAR@GMAIL.COM</text>
   <path d="${framePath(R - 118, 22, 118, 22, 1, 2)}" fill="${t.panelEdge}"/>
   <path d="${framePath(R - 117, 23, 116, 20, 1, 2)}" fill="${t.panel}"/>
   <rect x="${R - 109}" y="30" width="6" height="6" fill="${t.accent}"/>
@@ -96,54 +193,14 @@ ${cardStyle()}
   ${pixelRule(t, L, 52, W - L * 2)}
   <text class="b" x="${W / 2}" y="82" text-anchor="middle" font-size="14" fill="${t.text}">Open to internships and collaborations — anything that puts data</text>
   <text class="b" x="${W / 2}" y="102" text-anchor="middle" font-size="14" fill="${t.text}">or LLMs to real use. If that's your project, say hello.</text>
-  <text class="k" x="${W / 2}" y="128" text-anchor="middle" font-size="9" letter-spacing="1" fill="${t.muted}">BUILT WITH CARE BY PRINCE R · THANKS FOR VISITING</text>
-</svg>
-`;
-}
-
-dualWrite("connect", buildConnect);
-
-function buildStatus(t) {
-  const W = 864;
-  const H = 44;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Status: President at Microsoft AI Club, building LLM and data apps, open to 2026 internships">
-  <style>
-${cardStyle()}
-  </style>
-  <path d="${framePath(2, 3, W - 2, H - 3, 1, 2)}" fill="${t.shadow[0]}" opacity="${t.shadow[1]}"/>
-  <path d="${framePath(0, 0, W - 2, H - 3, 1, 2)}" fill="${t.panelEdge}"/>
-  <path d="${framePath(2, 2, W - 6, H - 7, 1, 2)}" fill="${t.panel}"/>
-  <rect x="16" y="17" width="8" height="8" fill="${t.accent}">
-    <animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/>
-  </rect>
-  <text class="k" x="34" y="25" font-size="10" letter-spacing="1" fill="${t.accentText}">NOW:</text>
-  <text class="b" x="78" y="25.5" font-size="13" fill="${t.ink}">President @ Microsoft AI Club · Building LLM &amp; data apps · Open to 2026 internships</text>
-  <rect x="652" y="16" width="7" height="11" fill="${t.accent}">
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.1s" repeatCount="indefinite"/>
-  </rect>
-</svg>
-`;
-}
-
-dualWrite("status", buildStatus);
-
-function buildIntro(t) {
-  const W = 864;
-  const H = 38;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="princekumar-dev profile — AI and Data Science, Full-Stack Engineer">
-  <style>
-${cardStyle()}
-  </style>
-  <path d="${framePath(0, 0, W, H, 1, 2)}" fill="${t.panelEdge}"/>
-  <path d="${framePath(1, 1, W - 2, H - 2, 1, 2)}" fill="${t.panel}"/>
-  <rect x="14" y="15" width="7" height="7" fill="${t.accent}">
-    <animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/>
-  </rect>
-  <text class="k" x="30" y="22.5" font-size="10" letter-spacing="1" fill="${t.ink}">PRINCEKUMAR-DEV / PROFILE</text>
-  <text class="b" x="260" y="23" font-size="12" fill="${t.muted}">AI &amp; Data Science · Full-Stack Builder</text>
-  <text class="k" x="${W - 18}" y="22.5" text-anchor="end" font-size="9.5" letter-spacing="0.8" fill="${t.accentText}">[ READY ]</text>
+  <text class="k" x="${W / 2}" y="128" text-anchor="middle" font-size="9" letter-spacing="1" fill="${t.muted}">EOF · BUILT WITH CARE BY PRINCE R</text>
 </svg>
 `;
 }
 
 dualWrite("intro", buildIntro);
+for (const s of SECTIONS) {
+  dualWrite(s.slug, (t) => buildSection(t, s));
+}
+dualWrite("status", buildStatus);
+dualWrite("connect", buildConnect);
