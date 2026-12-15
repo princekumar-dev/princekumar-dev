@@ -139,9 +139,9 @@
 <div align="center">
 
   <p>
-    <img src="https://img.shields.io/github/followers/princekumar-dev?color=2B2822&style=flat-square&label=FOLLOWERS" alt="Followers" />
-    <img src="https://img.shields.io/github/stars/princekumar-dev?color=2B2822&style=flat-square&label=STARS" alt="Stars" />
-    <a href="https://github.com/princekumar-dev?tab=followers"><img src="https://img.shields.io/badge/🟢_OPEN_TO_WORK-5DB872?style=flat-square&labelColor=181715" alt="Open to work" /></a>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-followers.svg?v=5" /><img src="./assets/stat-followers.light.svg?v=5" height="26" alt="Followers 4" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-stars.svg?v=5" /><img src="./assets/stat-stars.light.svg?v=5" height="26" alt="Stars 8" /></picture>
+    <a href="https://github.com/princekumar-dev?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-opentowork.svg?v=5" /><img src="./assets/stat-opentowork.light.svg?v=5" height="26" alt="Open to work" /></picture></a>
   </p>
 
 </div>

@@ -180,3 +180,46 @@ ${cardStyle()}
 for (const tab of NAV_TABS) {
   dualWrite(tab.slug, (t) => buildNavTab(t, tab));
 }
+
+const STAT_CHIPS = [
+  { slug: "stat-followers", label: "FOLLOWERS", val: "4" },
+  { slug: "stat-stars", label: "STARS", val: "8" },
+  { slug: "stat-opentowork", label: "OPEN TO WORK", val: null, live: true },
+];
+
+function buildStatChip(t, s) {
+  const H = 26;
+  if (s.val === null) {
+    const W = Math.round(s.label.length * 7.2 + 34);
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.label)}">
+  <style>
+${cardStyle()}
+  </style>
+  <path d="${framePath(0, 0, W, H, 1, 2)}" fill="${t.accent}" opacity="${t.key === "dark" ? "0.38" : "0.28"}"/>
+  <path d="${framePath(1, 1, W - 2, H - 2, 1, 2)}" fill="${t.panel}"/>
+  <rect x="10" y="10" width="6" height="6" fill="${t.accent}">
+    <animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+  <text class="k" x="22" y="16.5" font-size="9" letter-spacing="0.5" fill="${t.accentText}">${esc(s.label)}</text>
+</svg>
+`;
+  }
+  const lw = Math.round(s.label.length * 7.0 + 18);
+  const vw = Math.round(s.val.length * 7.5 + 16);
+  const W = lw + vw;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`${s.label} ${s.val}`)}">
+  <style>
+${cardStyle()}
+  </style>
+  <path d="${framePath(0, 0, W, H, 1, 2)}" fill="${t.panelEdge}"/>
+  <path d="${framePath(1, 1, W - 2, H - 2, 1, 2)}" fill="${t.panel}"/>
+  <rect x="${lw}" y="2" width="${vw - 2}" height="${H - 4}" fill="${t.accent}" opacity="${t.key === "dark" ? "0.24" : "0.14"}"/>
+  <text class="k" x="${lw / 2}" y="16.5" text-anchor="middle" font-size="9" letter-spacing="0.4" fill="${t.muted}">${esc(s.label)}</text>
+  <text class="k" x="${lw + vw / 2 - 1}" y="16.5" text-anchor="middle" font-size="9.5" fill="${t.ink}">${esc(s.val)}</text>
+</svg>
+`;
+}
+
+for (const s of STAT_CHIPS) {
+  dualWrite(s.slug, (t) => buildStatChip(t, s));
+}
