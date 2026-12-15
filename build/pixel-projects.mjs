@@ -90,7 +90,7 @@ function renderCard(t, p, i, grid) {
     `<text class="k" x="${titleX}" y="52" font-size="9" letter-spacing="1.05" fill="${t.accentText}">${esc(p.kicker)}</text>`,
     `<path d="${framePath(R - badgeW, 18, badgeW, 20, 1, 2)}" fill="${isFlagship ? a : t.panelEdge}"/>`,
     `<path d="${framePath(R - badgeW + 1, 19, badgeW - 2, 18, 1, 2)}" fill="${isFlagship ? a : t.panel}" opacity="${isFlagship ? (t.key === "dark" ? "0.28" : "0.14") : "1"}"/>`,
-    `<text class="k" x="${R - badgeW / 2}" y="31" text-anchor="middle" font-size="9" letter-spacing="0.8" fill="${isFlagship ? t.accentText : t.muted}">${badgeText}</text>`,
+    `<text class="k" x="${R - badgeW / 2}" y="31" text-anchor="middle" font-size="9" letter-spacing="0.8" fill="${isFlagship ? "#FAF8F3" : t.muted}">${badgeText}</text>`,
   );
 
   parts.push(pixelRule(t, L, 68, USABLE));
