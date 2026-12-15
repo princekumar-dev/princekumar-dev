@@ -31,7 +31,7 @@ for (const [a, b, name] of [
 const refs = [
   ...md.matchAll(/(?:src|href)="\.\/([^"]+)"/g),
   ...md.matchAll(/srcset="\.\/([^"]+)"/g),
-].map((m) => m[1]);
+].map((m) => m[1].split("?")[0]);
 const uniq = [...new Set(refs)];
 for (const r of uniq) (existsSync(join(root, r)) ? ok : bad)(`asset ${r} (${refs.filter((x) => x === r).length} refs)`);
 
