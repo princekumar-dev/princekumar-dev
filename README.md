@@ -8,11 +8,11 @@
   <br/><br/>
 
   <p>
-    <a href="https://my-portfolio-077.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-CC785C?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><img src="https://img.shields.io/badge/LinkedIn-2B2822?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:prince55833kumar@gmail.com"><img src="https://img.shields.io/badge/Email-2B2822?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://github.com/sponsors/princekumar-dev"><img src="https://img.shields.io/badge/Sponsor-2B2822?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
-    <a href="https://www.buymeacoffee.com/princekumar-dev"><img src="https://img.shields.io/badge/Coffee-2B2822?style=flat-square&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" /></a>
+    <a href="https://my-portfolio-077.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio.svg?v=2" /><img src="./assets/btn-portfolio.light.svg?v=2" height="32" alt="Portfolio" /></picture></a>
+    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin.svg?v=2" /><img src="./assets/btn-linkedin.light.svg?v=2" height="32" alt="LinkedIn" /></picture></a>
+    <a href="mailto:prince55833kumar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email.svg?v=2" /><img src="./assets/btn-email.light.svg?v=2" height="32" alt="Email" /></picture></a>
+    <a href="https://github.com/sponsors/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-sponsor.svg?v=2" /><img src="./assets/btn-sponsor.light.svg?v=2" height="32" alt="Sponsor" /></picture></a>
+    <a href="https://www.buymeacoffee.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-coffee.svg?v=2" /><img src="./assets/btn-coffee.light.svg?v=2" height="32" alt="Buy Me A Coffee" /></picture></a>
   </p>
 
 </div>
@@ -152,11 +152,11 @@
   </a>
 
   <p>
-    <a href="https://github.com/princekumar-dev"><img src="https://img.shields.io/badge/GitHub-CC785C?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><img src="https://img.shields.io/badge/LinkedIn-2B2822?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://instagram.com/prince_r_94"><img src="https://img.shields.io/badge/Instagram-2B2822?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="mailto:prince55833kumar@gmail.com"><img src="https://img.shields.io/badge/Email-2B2822?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://www.buymeacoffee.com/princekumar-dev"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-2B2822?style=flat-square&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" /></a>
+    <a href="https://github.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github.svg?v=2" /><img src="./assets/btn-github.light.svg?v=2" height="32" alt="GitHub" /></picture></a>
+    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin.svg?v=2" /><img src="./assets/btn-linkedin.light.svg?v=2" height="32" alt="LinkedIn" /></picture></a>
+    <a href="https://instagram.com/prince_r_94"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram.svg?v=2" /><img src="./assets/btn-instagram.light.svg?v=2" height="32" alt="Instagram" /></picture></a>
+    <a href="mailto:prince55833kumar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email.svg?v=2" /><img src="./assets/btn-email.light.svg?v=2" height="32" alt="Email" /></picture></a>
+    <a href="https://www.buymeacoffee.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-buymeacoffee.svg?v=2" /><img src="./assets/btn-buymeacoffee.light.svg?v=2" height="32" alt="Buy Me A Coffee" /></picture></a>
   </p>
 
 </div>
