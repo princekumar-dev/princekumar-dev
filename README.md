@@ -1,8 +1,8 @@
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/intro.svg?v=7" />
-    <img src="./assets/intro.light.svg?v=7" width="100%" alt="PRINCEKUMAR-DEV / PROFILE — AI &amp; Data Science · Full-Stack Builder [ READY ]" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/intro.svg?v=8" />
+    <img src="./assets/intro.light.svg?v=8" width="100%" alt="PRINCEKUMAR-DEV / PROFILE — AI &amp; Data Science · Full-Stack Builder [ READY ]" />
   </picture>
 
   <p>
