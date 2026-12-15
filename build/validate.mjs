@@ -70,8 +70,6 @@ const files = [
   "assets/header.svg",
   "assets/header.light.svg",
   "assets/divider.svg",
-  "assets/crest.svg",
-  "assets/crest.light.svg",
   "assets/stack.svg",
   "assets/analytics.svg",
 ];
