@@ -21,9 +21,9 @@ const SECTIONS = [
     color: "#CC785C",
   },
   {
-    slug: "sec-experience",
-    title: "02 · EXPERIENCE",
-    sub: "Four roles, three internships, one club — newest first.",
+    slug: "sec-projects",
+    title: "02 · FEATURED PROJECTS",
+    sub: "Things I built for campus and beyond — five of them live.",
     color: "#CC785C",
   },
   {
@@ -33,9 +33,9 @@ const SECTIONS = [
     color: "#CC785C",
   },
   {
-    slug: "sec-projects",
-    title: "04 · FEATURED PROJECTS",
-    sub: "Things I built for campus and beyond — five of them live.",
+    slug: "sec-experience",
+    title: "04 · EXPERIENCE",
+    sub: "Four roles, three internships, one club — newest first.",
     color: "#CC785C",
   },
   {
@@ -126,3 +126,24 @@ ${cardStyle()}
 }
 
 dualWrite("status", buildStatus);
+
+function buildIntro(t) {
+  const W = 864;
+  const H = 38;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="princekumar-dev profile — AI and Data Science, Full-Stack Engineer">
+  <style>
+${cardStyle()}
+  </style>
+  <path d="${framePath(0, 0, W, H, 1, 2)}" fill="${t.panelEdge}"/>
+  <path d="${framePath(1, 1, W - 2, H - 2, 1, 2)}" fill="${t.panel}"/>
+  <rect x="14" y="15" width="7" height="7" fill="${t.accent}">
+    <animate attributeName="opacity" values="1;.3;1" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+  <text class="k" x="30" y="22.5" font-size="10" letter-spacing="1" fill="${t.ink}">PRINCEKUMAR-DEV / PROFILE</text>
+  <text class="b" x="260" y="23" font-size="12" fill="${t.muted}">AI &amp; Data Science · Full-Stack Builder</text>
+  <text class="k" x="${W - 18}" y="22.5" text-anchor="end" font-size="9.5" letter-spacing="0.8" fill="${t.accentText}">[ READY ]</text>
+</svg>
+`;
+}
+
+dualWrite("intro", buildIntro);

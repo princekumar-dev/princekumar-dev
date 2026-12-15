@@ -187,7 +187,11 @@ function photoRects(T) {
       const col = colors[r * cols + c];
       let run = 1;
       while (c + run < cols && colors[r * cols + c + run] === col && run < 4) run++;
-      const d = 0.04 + (c / cols) * 0.48 + rnd() * 0.34;
+      // Center-outward radial wave + subtle jitter so the portrait materializes organically
+      const dx = (c - cols * 0.5) / (cols * 0.5);
+      const dy = (r - rows * 0.45) / (rows * 0.55);
+      const radial = Math.min(1, Math.hypot(dx, dy) * 0.72);
+      const d = 0.14 + radial * 0.65 + rnd() * 0.32;
       const b = Math.round(d / bucket);
       const key = `${col}|${b}`;
       if (!batches.has(key)) batches.set(key, []);
@@ -210,7 +214,7 @@ function nameRects(T, dx = 0, dy = 0, fill = T.name, delayOffset = 0) {
   const bucket = 0.05;
   const batches = new Map();
   for (const [c, r] of name.ink) {
-    const d = delayOffset + 0.65 + rnd() * 0.85 + (c / name.cols) * 0.2;
+    const d = delayOffset + 0.85 + rnd() * 0.65 + (c / name.cols) * 0.2;
     const b = Math.round(d / bucket);
     if (!batches.has(b)) batches.set(b, []);
     batches.get(b).push(`M${RX + dx + c * NC} ${nameY + dy + r * NC}h${NC}v${NC}h${-NC}Z`);
@@ -239,8 +243,8 @@ function pixelRule(T, x, y, w) {
 }
 
 const PIXEL_CSS = `
-      @keyframes px-in{from{opacity:0}to{opacity:1}}
-      .px{animation:px-in .18s ease-out both}
+      @keyframes px-in{from{opacity:0;transform:translateY(1.5px)}to{opacity:1;transform:translateY(0)}}
+      .px{animation:px-in .24s cubic-bezier(.22,1,.36,1) both}
       @media (prefers-reduced-motion:reduce){.px{animation:none}}`;
 
 function build(theme) {
@@ -346,12 +350,12 @@ function build(theme) {
     </g>
 
     <!-- punchline -->
-    <text class="b" x="${RX}" y="${tagY}" font-size="19.5" font-weight="500" fill="${T.muted}" letter-spacing=".2">
+    <text class="b px" style="animation-delay:1.35s" x="${RX}" y="${tagY}" font-size="19.5" font-weight="500" fill="${T.muted}" letter-spacing=".2">
       ${HEADER.TAGLINE}
     </text>
 
     <!-- pixel-stepped stack chips with colored pixel micro-icons -->
-    <g class="k" font-size="10.5" letter-spacing=".3">
+    <g class="k px" style="animation-delay:1.50s" font-size="10.5" letter-spacing=".3">
       ${chipBoxes
         .map((b, i) => {
           const sp = CHIP_SPRITES[i % CHIP_SPRITES.length];
