@@ -8,11 +8,11 @@
   <br/><br/>
 
   <p>
-    <a href="https://my-portfolio-077.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-CC785C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><img src="https://img.shields.io/badge/LinkedIn-2B2822?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:prince55833kumar@gmail.com"><img src="https://img.shields.io/badge/Email-2B2822?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://github.com/sponsors/princekumar-dev"><img src="https://img.shields.io/badge/Sponsor-2B2822?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
-    <a href="https://www.buymeacoffee.com/princekumar-dev"><img src="https://img.shields.io/badge/Coffee-2B2822?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" /></a>
+    <a href="https://my-portfolio-077.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-CC785C?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><img src="https://img.shields.io/badge/LinkedIn-2B2822?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:prince55833kumar@gmail.com"><img src="https://img.shields.io/badge/Email-2B2822?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/sponsors/princekumar-dev"><img src="https://img.shields.io/badge/Sponsor-2B2822?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
+    <a href="https://www.buymeacoffee.com/princekumar-dev"><img src="https://img.shields.io/badge/Coffee-2B2822?style=flat-square&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" /></a>
   </p>
 
 </div>
@@ -21,33 +21,65 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" aria-hidden="true" />
 
-## 🧑 About
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-about.svg" />
+  <img src="./assets/sec-about.light.svg" width="100%" alt="01 · ABOUT — Third year, still curious, already shipping." />
+</picture>
 
-*Third year, still curious, already shipping.*
-
-<!-- about:begin -->
+<!-- crest:begin -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/crest.svg" />
-    <img src="./assets/crest.light.svg" width="420" alt="Isometric illustration of Prince R at a desk — a monitor showing code, a keyboard, a mug, a small plant and an office chair" />
+    <img src="./assets/crest.light.svg" width="760" alt="Animated pixel-art technical journey map from START to FINISH — Prince R" />
   </picture>
 </div>
+<!-- crest:end -->
 
-<img src="./assets/about.svg" width="100%" alt="I’m Prince R — third-year B.Tech, Artificial Intelligence &amp; Data Science. I build full-stack web apps end to end, and increasingly wire LLMs and real data into things people can actually use. Most of what’s below started as coursework or a hackathon build — and refused to stay a demo." />
+<br/>
+
+<!-- about:begin -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about.svg" />
+  <img src="./assets/about.light.svg" width="100%" alt="I’m Prince R — third-year B.Tech, Artificial Intelligence &amp; Data Science. I build full-stack web apps end to end, and increasingly wire LLMs and real data into things people can actually use. Most of what’s below started as coursework or a hackathon build — and refused to stay a demo." />
+</picture>
 <!-- about:end -->
 
 <br/>
 
 <img src="./assets/divider.svg" width="100%" alt="" aria-hidden="true" />
 
-## 🛠️ Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-experience.svg" />
+  <img src="./assets/sec-experience.light.svg" width="100%" alt="02 · EXPERIENCE — Four roles, three internships, one club — newest first." />
+</picture>
 
-*What I’m learning on — chosen for shipping, not for résumés.*
+<!-- experience:begin -->
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg" />
+    <img src="./assets/experience.light.svg" width="100%" alt="Experience timeline — President at Microsoft AI Club (2026 — Present); AI &amp; Machine Learning Intern at Elevate Labs (May — Jul 2026); AI &amp; Data Science Intern at Zeptoware Systems (Jun 2026); Web Development Intern at Empower Software Hub (Jul — Aug 2025)" />
+  </picture>
+
+</div>
+<!-- experience:end -->
+
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="" aria-hidden="true" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack.svg" />
+  <img src="./assets/sec-stack.light.svg" width="100%" alt="03 · TECH STACK — What I'm learning on — chosen for shipping, not for resumes." />
+</picture>
 
 <!-- stack:begin -->
 <div align="center">
 
-  <img src="./assets/stack.svg" width="640" alt="TypeScript, JavaScript, Python, Java. React, Next.js, Tailwind CSS, HTML5, CSS3. Node.js, Flask, MongoDB" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg" />
+    <img src="./assets/stack.light.svg" width="760" alt="FRONTEND: React, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Next.js. BACKEND: Node.js, Express, Python, Java, REST APIs. DATABASES: MongoDB, PostgreSQL, MySQL, Firebase. TOOLS: Git, GitHub, Docker, Linux, AWS" />
+  </picture>
 
 </div>
 <!-- stack:end -->
@@ -57,15 +89,16 @@
 <img src="./assets/divider.svg" width="100%" alt="" aria-hidden="true" />
 
 <!-- projects:begin -->
-## 🚀 Featured Projects
-
-*Things I built for campus and beyond — five of them live.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-projects.svg" />
+  <img src="./assets/sec-projects.light.svg" width="100%" alt="04 · FEATURED PROJECTS — Things I built for campus and beyond — five of them live." />
+</picture>
 
 <div align="center">
 
-  <a href="https://msec-campusserve.vercel.app"><img src="./assets/projects/campus-serve.svg" width="32%" alt="Campus Serve — campus maintenance, procurement and operations platform" /></a> <a href="https://msec-academics.vercel.app"><img src="./assets/projects/msec-academics.svg" width="32%" alt="MSEC Academics — academic management system for marksheets and reports" /></a> <a href="https://msec-connect.vercel.app/"><img src="./assets/projects/msec-connect.svg" width="32%" alt="MSEC Connect — venue booking for seminar halls and auditoriums" /></a>
+  <a href="https://msec-campusserve.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/campus-serve.svg" /><img src="./assets/projects/campus-serve.light.svg" width="32%" alt="Campus Serve — campus maintenance, procurement and operations platform" /></picture></a> <a href="https://msec-academics.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-academics.svg" /><img src="./assets/projects/msec-academics.light.svg" width="32%" alt="MSEC Academics — academic management system for marksheets and reports" /></picture></a> <a href="https://msec-connect.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-connect.svg" /><img src="./assets/projects/msec-connect.light.svg" width="32%" alt="MSEC Connect — venue booking for seminar halls and auditoriums" /></picture></a>
 
-  <a href="https://msec-notify.vercel.app"><img src="./assets/projects/msec-notify.svg" width="32%" alt="MSEC Notify — leave and late-attendance parent alert system" /></a> <a href="https://github.com/princekumar-dev/Logipilot"><img src="./assets/projects/logipilot.svg" width="32%" alt="LogiPilot — AI logistics platform for delay prediction and route optimisation" /></a> <a href="https://busy-bot-eight.vercel.app"><img src="./assets/projects/busybot.svg" width="32%" alt="BusyBot — AI auto-reply assistant" /></a>
+  <a href="https://msec-notify.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-notify.svg" /><img src="./assets/projects/msec-notify.light.svg" width="32%" alt="MSEC Notify — leave and late-attendance parent alert system" /></picture></a> <a href="https://github.com/princekumar-dev/Logipilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/logipilot.svg" /><img src="./assets/projects/logipilot.light.svg" width="32%" alt="LogiPilot — AI logistics platform for delay prediction and route optimisation" /></picture></a> <a href="https://busy-bot-eight.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/busybot.svg" /><img src="./assets/projects/busybot.light.svg" width="32%" alt="BusyBot — AI auto-reply assistant" /></picture></a>
 
 </div>
 <!-- projects:end -->
@@ -74,14 +107,18 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" aria-hidden="true" />
 
-## 📊 GitHub Analytics
-
-*The graph doesn’t lie.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-analytics.svg" />
+  <img src="./assets/sec-analytics.light.svg" width="100%" alt="05 · GITHUB ANALYTICS — The graph doesn't lie." />
+</picture>
 
 <!-- analytics:begin -->
 <div align="center">
 
-  <img src="./assets/analytics.svg" width="640" alt="GitHub analytics — 833 contributions across 98 active days, 717 commits, 47 repositories, and the last twelve months of activity peaking in August" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg" />
+    <img src="./assets/analytics.light.svg" width="760" alt="GitHub analytics — 887 contributions across 95 active days, 868 commits, 46 repositories, and the last twelve months of activity peaking in August" />
+  </picture>
 
 </div>
 <!-- analytics:end -->
@@ -100,26 +137,26 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" aria-hidden="true" />
 
-## 📫 Let’s Connect
-
-*Open to internships, collaborations, and strong opinions about tabs vs. spaces.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-connect.svg" />
+  <img src="./assets/sec-connect.light.svg" width="100%" alt="06 · LET'S CONNECT — Open to internships, collaborations, and strong opinions about tabs vs. spaces." />
+</picture>
 
 <div align="center">
 
-  <p><b>Write to me</b> — <a href="mailto:prince55833kumar@gmail.com">prince55833kumar@gmail.com</a></p>
+  <a href="mailto:prince55833kumar@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect.svg" />
+      <img src="./assets/connect.light.svg" width="760" alt="Write to prince55833kumar@gmail.com — Open to internships and collaborations" />
+    </picture>
+  </a>
 
   <p>
-    <a href="https://github.com/princekumar-dev"><img src="https://img.shields.io/badge/GitHub-CC785C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><img src="https://img.shields.io/badge/LinkedIn-2B2822?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://instagram.com/prince_r_94"><img src="https://img.shields.io/badge/Instagram-2B2822?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="mailto:prince55833kumar@gmail.com"><img src="https://img.shields.io/badge/Email-2B2822?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://www.buymeacoffee.com/princekumar-dev"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-2B2822?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" /></a>
+    <a href="https://github.com/princekumar-dev"><img src="https://img.shields.io/badge/GitHub-CC785C?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><img src="https://img.shields.io/badge/LinkedIn-2B2822?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://instagram.com/prince_r_94"><img src="https://img.shields.io/badge/Instagram-2B2822?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="mailto:prince55833kumar@gmail.com"><img src="https://img.shields.io/badge/Email-2B2822?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://www.buymeacoffee.com/princekumar-dev"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-2B2822?style=flat-square&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" /></a>
   </p>
-
-  <p>Open to <b>internships</b> and <b>collaborations</b> — anything that puts data or LLMs to real use. If that’s your project, say hello.</p>
-
-  <br/>
-
-  <sub>Built with care by <a href="https://github.com/princekumar-dev"><b>Prince R</b></a> · Thanks for visiting ⭐</sub>
 
 </div>

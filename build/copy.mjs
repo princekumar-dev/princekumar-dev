@@ -10,7 +10,7 @@ export const HEADER = {
   EYEBROW: "B.TECH · AI &amp; DATA SCIENCE",
   EYEBROW_PLAIN: "B.TECH · AI & DATA SCIENCE",
   NAME: "Prince R",
-  TAGLINE: "Third-year undergrad. I learn by building — and ship what I learn.",
+  TAGLINE: "Third-year undergrad. I build full-stack apps — and ship what I learn.",
   CHIPS: ["TypeScript", "React", "Python", "AI / ML"],
   ENGRAVING: "AI · DS",
 };
@@ -114,86 +114,102 @@ export const PROJECTS = [
   },
 ];
 
-/* The tech stack card. Icons are full-colour brand marks, so this card is the
-   one place where the accent stays out of the way: coral mark and kicker,
-   muted group labels, and the logos carry the colour. */
+/* The tech stack card — mirrored from the portfolio's Skills section, so the
+   README and the site never disagree. Icons are full-colour brand marks, so
+   this card is the one place where the accent stays out of the way: coral
+   mark and kicker, muted group labels, and the logos carry the colour.
+   `custom` marks are drawn by the generator (no devicon exists for them). */
 export const STACK = {
   title: "Tech Stack",
   kicker: "WHAT I SHIP WITH",
-  count: "12 TOOLS",
+  count: "21 TOOLS",
   groups: [
-    {
-      label: "LANGUAGES",
-      items: [
-        { slug: "typescript", name: "TypeScript" },
-        { slug: "javascript", name: "JavaScript" },
-        { slug: "python", name: "Python" },
-        { slug: "java", name: "Java" },
-      ],
-    },
     {
       label: "FRONTEND",
       items: [
         { slug: "react", name: "React" },
-        { slug: "nextjs", name: "Next.js" },
-        { slug: "tailwindcss", name: "Tailwind CSS" },
+        { slug: "javascript", name: "JavaScript" },
+        { slug: "typescript", name: "TypeScript" },
         { slug: "html5", name: "HTML5" },
         { slug: "css3", name: "CSS3" },
+        { slug: "tailwindcss", name: "Tailwind CSS" },
+        { slug: "nextjs", name: "Next.js" },
       ],
     },
     {
-      label: "BACKEND & DATA",
+      label: "BACKEND",
       items: [
         { slug: "nodejs", name: "Node.js" },
-        { slug: "flask", name: "Flask" },
+        { slug: "express", name: "Express" },
+        { slug: "python", name: "Python" },
+        { slug: "java", name: "Java" },
+        { slug: "rest", name: "REST APIs", custom: true },
+      ],
+    },
+    {
+      label: "DATABASES",
+      items: [
         { slug: "mongodb", name: "MongoDB" },
+        { slug: "postgresql", name: "PostgreSQL" },
+        { slug: "mysql", name: "MySQL" },
+        { slug: "firebase", name: "Firebase" },
+      ],
+    },
+    {
+      label: "TOOLS",
+      items: [
+        { slug: "git", name: "Git" },
+        { slug: "github", name: "GitHub" },
+        { slug: "docker", name: "Docker" },
+        { slug: "linux", name: "Linux" },
+        { slug: "aws", name: "AWS", devicon: "amazonwebservices" },
       ],
     },
   ],
 };
 
-/* Numbers read off the live APIs when this card was built (2026-10-17).
+/* Numbers read off the live APIs when this card was built (2026-12-15).
  * They are baked in rather than fetched at render time: a README cannot run
  * code, so anything live would have to be an external image — which is exactly
- * what this card replaces. Re-run analytics.mjs to refresh them.
+ * what this card replaces. Re-run pixel-analytics.mjs to refresh them.
  *
- * `months` is the last twelve, oldest first, and only counts days GitHub
- * recorded a contribution on; `activeDays` is why the streak reads the way it
- * does — the work is concentrated, not daily. */
+ * `months` is the last twelve, oldest first (Dec 2025 → Nov 2026), counted
+ * from github.com/users/princekumar-dev/contributions; `activeDays` is why the
+ * streak reads the way it does — the work is concentrated, not daily. */
 export const ANALYTICS = {
   title: "GitHub Analytics",
   kicker: "CONTRIBUTION LOG",
   count: "SINCE 2024",
-  asOf: "17 OCT 2026",
+  asOf: "15 DEC 2026",
   stats: [
-    { label: "CONTRIBUTIONS", value: "833", sub: "98 active days" },
-    { label: "COMMITS", value: "717", sub: "13 PRs · 1 issue" },
-    { label: "REPOSITORIES", value: "47", sub: "7 stars · 3 followers" },
+    { label: "CONTRIBUTIONS", value: "887", sub: "95 active days" },
+    { label: "COMMITS", value: "868", sub: "public repos, all-time" },
+    { label: "REPOSITORIES", value: "46", sub: "8 stars · 4 followers" },
   ],
   months: [
-    { label: "NOV", value: 0 },
-    { label: "DEC", value: 7 },
+    { label: "DEC", value: 44 },
     { label: "JAN", value: 20 },
     { label: "FEB", value: 12 },
     { label: "MAR", value: 32 },
     { label: "APR", value: 148 },
-    { label: "MAY", value: 31 },
-    { label: "JUN", value: 86 },
+    { label: "MAY", value: 28 },
+    { label: "JUN", value: 68 },
     { label: "JUL", value: 105 },
     { label: "AUG", value: 179 },
-    { label: "SEP", value: 99 },
-    { label: "OCT", value: 21 },
+    { label: "SEP", value: 97 },
+    { label: "OCT", value: 130 },
+    { label: "NOV", value: 24 },
   ],
   languages: [
-    { name: "JavaScript", value: 15 },
+    { name: "JavaScript", value: 17 },
     { name: "TypeScript", value: 14 },
-    { name: "Python", value: 7 },
-    { name: "HTML", value: 3 },
-    { name: "CSS", value: 3 },
+    { name: "Python", value: 4 },
+    { name: "HTML", value: 4 },
+    { name: "Java", value: 2 },
   ],
   alt:
-    "GitHub analytics — 833 contributions across 98 active days, 717 commits, " +
-    "47 repositories, and the last twelve months of activity peaking in August",
+    "GitHub analytics — 887 contributions across 95 active days, 868 commits, " +
+    "46 repositories, and the last twelve months of activity peaking in August",
 };
 
 /* Profile views are the one figure that cannot simply be baked in: komarev
@@ -215,26 +231,71 @@ export const ABOUT = {
     "I build full-stack web apps end to end, and increasingly wire LLMs and real data " +
     "into things people can actually use. Most of what’s below started as coursework " +
     "or a hackathon build — and refused to stay a demo.",
+  chips: ["3RD YEAR", "OPEN TO INTERNSHIPS"],
   groups: [
+    {
+      label: "CURRENTLY",
+      items: [
+        "President of the **Microsoft AI Club** — leading builds, workshops and outreach",
+        "Shipping **full-stack web apps** end to end, from database to deploy",
+        "Wiring **LLMs** into products people actually use",
+        "Studying **machine learning**, system design and cloud fundamentals",
+      ],
+    },
     {
       label: "OFF THE CLOCK",
       items: [
-        "**Hackathons** — repeat competitor, occasional winner",
+        "**Hackathons** — repeat competitor, occasional winner (1st at NAKSHATRA ’25)",
         "**Open source** — tinkerer, PR-when-I-can",
         "**Always up for** — web dev, data, or whatever shipped this week in AI",
       ],
     },
-    {
-      label: "CURRENTLY",
-      items: [
-        "Studying **machine learning** alongside data structures and algorithms",
-        "Shipping **full-stack web apps** end to end",
-        "Wiring **LLMs** into products people actually use",
-        "Learning **system design** and cloud fundamentals",
-      ],
-    },
   ],
 };
+
+/* Experience, straight from the portfolio's Experience section — four roles,
+ * newest first. Rendered by pixel-experience.mjs as a pixel timeline. */
+export const EXPERIENCE = [
+  {
+    company: "Microsoft AI Club",
+    position: "President",
+    duration: "2026 — Present",
+    current: true,
+    desc:
+      "Leading the Department of AI & Data Science’s student community for 2026–27 — " +
+      "direction, outreach and the club’s INNOVATE · ANALYZE · CONNECT mission.",
+    tech: ["Leadership", "Workshops", "Hackathons", "Outreach"],
+  },
+  {
+    company: "Elevate Labs",
+    position: "AI & Machine Learning Intern",
+    duration: "May — Jul 2026",
+    award: "Best Performer",
+    desc:
+      "Data analysis, model development and ML solutions shipped under real deadlines — " +
+      "recognised Best Performer on completion.",
+    tech: ["Machine Learning", "Data Analysis", "Model Development"],
+  },
+  {
+    company: "Zeptoware Systems",
+    position: "AI & Data Science Intern",
+    duration: "Jun 2026",
+    desc:
+      "Selected for the Chennai programme on academic merit; hands-on AI & Data Science " +
+      "work in a professional environment.",
+    tech: ["Artificial Intelligence", "Data Science"],
+  },
+  {
+    company: "Empower Software Hub",
+    position: "Web Development Intern",
+    duration: "Jul — Aug 2025",
+    award: "Commendable",
+    desc:
+      "A month of web development with project work, delivered with the firm’s mentor — " +
+      "performance rated Commendable.",
+    tech: ["Web Development", "JavaScript", "Responsive Design"],
+  },
+];
 
 /** every glyph any generated asset draws — kept separate per face and per
  *  asset, because a subset embedded in six cards multiplies by six. */
@@ -247,13 +308,10 @@ export const ALL_TEXT = {
     HEADER.CHIPS.join(""),
     "0123456789 .,:/&—·↗'",
   ].join(""),
-  /* cards: the serif project names only — everything else on a card runs in
-     the system stack, which at 10–16px is indistinguishable and an order of
-     magnitude cheaper than embedding Inter six times over */
-  cardDisplay:
-    PROJECTS.map((p) => p.name).join("") +
-    STACK.title +
-    ANALYTICS.title +
-    ABOUT.lead +
-    "0123456789",
+  /* cards: the serif lead only — every card title and every big number is
+     pixel-rasterised by pixelate.py now (Arial Bold on a cell grid), and
+     everything else on a card runs in the system stack, which at 10–16px is
+     indistinguishable and an order of magnitude cheaper than embedding Inter
+     six times over */
+  cardDisplay: ABOUT.lead + "0123456789",
 };
