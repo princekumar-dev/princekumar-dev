@@ -26,17 +26,6 @@
   <img src="./assets/sec-about.light.svg?v=2" width="100%" alt="01 · ABOUT — Third year, still curious, already shipping." />
 </picture>
 
-<!-- crest:begin -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/crest.svg?v=2" />
-    <img src="./assets/crest.light.svg?v=2" width="760" alt="Animated pixel-art technical journey map from START to FINISH — Prince R" />
-  </picture>
-</div>
-<!-- crest:end -->
-
-<br/>
-
 <!-- about:begin -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about.svg?v=2" />
