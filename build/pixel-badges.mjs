@@ -60,7 +60,7 @@ const ICONS = {
       "BW.BW.WB",
       "BBBBBBBB",
     ],
-    pal: { B: "#3B82F6", W: "#FFFFFF" },
+    pal: { B: "#6C665C", W: "#FAF8F3" },
   },
   email: {
     rows: [
@@ -86,7 +86,7 @@ const ICONS = {
       "...RR...",
       "........",
     ],
-    pal: { R: "#E11D48" },
+    pal: { R: "#CC785C" },
   },
   coffee: {
     rows: [
@@ -99,7 +99,7 @@ const ICONS = {
       ".CCCCCC.",
       "........",
     ],
-    pal: { C: "#E8A55A", W: "#CC785C" },
+    pal: { C: "#8E8B82", W: "#CC785C" },
   },
   instagram: {
     rows: [
@@ -112,7 +112,7 @@ const ICONS = {
       ".RRRRRR.",
       "........",
     ],
-    pal: { R: "#CC785C", Y: "#E8A55A", W: "#FAF8F3" },
+    pal: { R: "#8E8B82", Y: "#B9B2A6", W: "#FAF8F3" },
   },
 };
 

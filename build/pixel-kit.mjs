@@ -94,8 +94,8 @@ export const makeRng = (seed = 0x9e3779b9) => {
  * is simply visible, so the artwork always resolves to its finished form.
  * ------------------------------------------------------------------ */
 export const revealCSS = () => `
-      @keyframes px-in{from{opacity:0}to{opacity:1}}
-      .px{animation:px-in .18s ease-out both}
+      @keyframes px-in{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}
+      .px{animation:px-in .28s cubic-bezier(.22,1,.36,1) both}
       @media (prefers-reduced-motion:reduce){.px{animation:none}}`;
 
 /* ------------------------------------------------------------------ *

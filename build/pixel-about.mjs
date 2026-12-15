@@ -111,9 +111,9 @@ function terminalBadge(x, y) {
     B: t.key === "dark" ? "#3A352E" : "#2B2823",
     S: "#16181D",
     R: "#CC785C",
-    A: "#E8A55A",
-    G: "#5DB872",
-    C: "#60A5FA",
+    A: "#C6BBA6",
+    G: "#E5A183",
+    C: "#8E8B82",
   };
   return (
     `<path d="${framePath(x, y, 52, 52, 1, 2)}" fill="${t.panelEdge}"/>` +
@@ -138,7 +138,7 @@ const HEADER_ICONS = {
       "BGGGGGG.",
       "........",
     ],
-    pal: { B: "#3A352E", C: "#181A1F", G: "#5DB872" },
+    pal: { B: "#6C665C", C: "#181A1F", G: "#CC785C" },
   },
   1: {
     rows: [
@@ -151,25 +151,18 @@ const HEADER_ICONS = {
       ".BBBBBB.",
       "........",
     ],
-    pal: { Y: "#E8A55A", G: "#FDE68A", B: "#755233" },
+    pal: { Y: "#CC785C", G: "#E5A183", B: "#6C665C" },
   },
 };
 
-/* Bullet 5x5 colored pixel micro-icons */
+/* Bullet 5x5 soft-monochrome + terracotta pixel micro-icons */
 const BULLET_ICONS = [
-  // 0: AI Club (blue/coral spark)
-  { rows: ["..B..", ".BCB.", "BCRCB", ".BCB.", "..B.."], pal: { B: "#60A5FA", C: "#E5A183", R: "#CC785C" } },
-  // 1: Full-stack (coral browser)
-  { rows: ["RRRRR", "R...R", "RGGGR", "RRRRR", "....."], pal: { R: "#CC785C", G: "#5DB872" } },
-  // 2: LLMs (amber/coral node)
-  { rows: ["A...A", ".R.R.", "..A..", ".R.R.", "A...A"], pal: { A: "#E8A55A", R: "#CC785C" } },
-  // 3: ML (emerald chart)
-  { rows: ["....G", "..G.G", "G.G.G", "G.G.G", "RRRRR"], pal: { G: "#5DB872", R: "#CC785C" } },
-  // 4: Hackathons (gold trophy)
-  { rows: ["YYYYY", "YGGGY", ".YYY.", "..Y..", ".BBB."], pal: { Y: "#E8A55A", G: "#FDE68A", B: "#8C6242" } },
-  // 5: Open source (emerald branch)
-  { rows: ["G...G", "G..G.", "G.G..", "GG...", "G...."], pal: { G: "#5DB872" } },
-  // 6: Always up for (coral bolt)
+  { rows: ["..B..", ".BCB.", "BCRCB", ".BCB.", "..B.."], pal: { B: "#8E8B82", C: "#E5A183", R: "#CC785C" } },
+  { rows: ["RRRRR", "R...R", "RGGGR", "RRRRR", "....."], pal: { R: "#CC785C", G: "#B9B2A6" } },
+  { rows: ["A...A", ".R.R.", "..A..", ".R.R.", "A...A"], pal: { A: "#8E8B82", R: "#CC785C" } },
+  { rows: ["....G", "..G.G", "G.G.G", "G.G.G", "RRRRR"], pal: { G: "#8E8B82", R: "#CC785C" } },
+  { rows: ["YYYYY", "YGGGY", ".YYY.", "..Y..", ".BBB."], pal: { Y: "#CC785C", G: "#E5A183", B: "#6C665C" } },
+  { rows: ["G...G", "G..G.", "G.G..", "GG...", "G...."], pal: { G: "#8E8B82" } },
   { rows: ["..RR.", ".RR..", "RRRR.", "..RR.", ".R..."], pal: { R: "#CC785C" } },
 ];
 
@@ -209,8 +202,7 @@ function card(theme) {
 
   let cx = R;
   [...ABOUT.chips].reverse().forEach((label, idx) => {
-    const isOpen = idx === 0;
-    const pipColor = isOpen ? "#5DB872" : t.accent;
+    const pipColor = idx === 0 ? t.accent : t.muted;
     const w = Math.round(label.length * 6.2 + 32);
     cx -= w;
     parts.push(
@@ -262,9 +254,9 @@ function card(theme) {
 
   parts.push(
     panelBox(t, L, y, COL_W, boxH),
-    `<rect x="${L + 8}" y="${y + 2}" width="${COL_W - 16}" height="3" fill="${t.accent}" opacity="0.9"/>`,
+    `<rect x="${L + 8}" y="${y + 2}" width="${COL_W - 16}" height="2" fill="${t.accent}" opacity="0.85"/>`,
     panelBox(t, L + COL_W + GUTTER, y, COL_W, boxH),
-    `<rect x="${L + COL_W + GUTTER + 8}" y="${y + 2}" width="${COL_W - 16}" height="3" fill="#5DB872" opacity="0.9"/>`,
+    `<rect x="${L + COL_W + GUTTER + 8}" y="${y + 2}" width="${COL_W - 16}" height="2" fill="${t.faint}" opacity="0.85"/>`,
     ...left.out,
     ...right.out,
   );

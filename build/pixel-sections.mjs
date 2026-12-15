@@ -24,7 +24,7 @@ const SECTIONS = [
     slug: "sec-experience",
     title: "02 · EXPERIENCE",
     sub: "Four roles, three internships, one club — newest first.",
-    color: "#5DB872",
+    color: "#CC785C",
   },
   {
     slug: "sec-stack",
@@ -48,7 +48,7 @@ const SECTIONS = [
     slug: "sec-connect",
     title: "06 · LET'S CONNECT",
     sub: "Open to internships, collaborations, and strong opinions about tabs vs. spaces.",
-    color: "#5DB872",
+    color: "#CC785C",
   },
 ];
 
@@ -91,7 +91,7 @@ ${cardStyle()}
   <text class="k" x="${L + 16}" y="34" font-size="11" letter-spacing="1.1" fill="${t.ink}">WRITE TO ME: PRINCE55833KUMAR@GMAIL.COM</text>
   <path d="${framePath(R - 118, 22, 118, 22, 1, 2)}" fill="${t.panelEdge}"/>
   <path d="${framePath(R - 117, 23, 116, 20, 1, 2)}" fill="${t.panel}"/>
-  <rect x="${R - 109}" y="30" width="6" height="6" fill="#5DB872"/>
+  <rect x="${R - 109}" y="30" width="6" height="6" fill="${t.accent}"/>
   <text class="k" x="${R - 53}" y="36.5" text-anchor="middle" font-size="8.5" fill="${t.ink}">OPEN TO WORK</text>
   ${pixelRule(t, L, 52, W - L * 2)}
   <text class="b" x="${W / 2}" y="82" text-anchor="middle" font-size="14" fill="${t.text}">Open to internships and collaborations — anything that puts data</text>

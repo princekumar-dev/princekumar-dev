@@ -5,8 +5,8 @@
   .b{font-family:'Pixelify Sans','Silkscreen',monospace;font-weight:400}
   .l{font-family:'Pixelify Sans','Silkscreen',monospace;font-weight:600}
 
-      @keyframes px-in{from{opacity:0}to{opacity:1}}
-      .px{animation:px-in .18s ease-out both}
+      @keyframes px-in{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}
+      .px{animation:px-in .28s cubic-bezier(.22,1,.36,1) both}
       @media (prefers-reduced-motion:reduce){.px{animation:none}}
   </style>
   <path d="M4,3L116,3L117,3L117,4L118,4L118,5L118,32L117,32L117,33L116,33L116,34L4,34L3,34L3,33L2,33L2,32L2,5L3,5L3,4L4,4L4,3Z" fill="#5A5044" opacity=".16"/>

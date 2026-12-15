@@ -3,8 +3,8 @@
   <desc id="dp3">MSEC Notify — leave and late-attendance parent alert system</desc>
   <defs>
     <radialGradient id="pg-light-3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(46 36) scale(90 70)">
-      <stop offset="0" stop-color="#4E9AD9" stop-opacity=".10"/>
-      <stop offset="1" stop-color="#4E9AD9" stop-opacity="0"/>
+      <stop offset="0" stop-color="#CC785C" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#CC785C" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <style>
@@ -13,19 +13,19 @@
   .b{font-family:'Pixelify Sans','Silkscreen',monospace;font-weight:400}
   .l{font-family:'Pixelify Sans','Silkscreen',monospace;font-weight:600}
 
-      @keyframes px-in{from{opacity:0}to{opacity:1}}
-      .px{animation:px-in .18s ease-out both}
+      @keyframes px-in{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}
+      .px{animation:px-in .28s cubic-bezier(.22,1,.36,1) both}
       @media (prefers-reduced-motion:reduce){.px{animation:none}}
   </style>
   <path d="M9,4L293,4L295,4L295,6L297,6L297,8L299,8L299,10L299,196L297,196L297,198L295,198L295,200L293,200L293,202L9,202L7,202L7,200L5,200L5,198L3,198L3,196L3,10L5,10L5,8L7,8L7,6L9,6L9,4Z" fill="#5A5044" opacity=".16"/><path d="M6,0L290,0L292,0L292,2L294,2L294,4L296,4L296,6L296,192L294,192L294,194L292,194L292,196L290,196L290,198L6,198L4,198L4,196L2,196L2,194L0,194L0,192L0,6L2,6L2,4L4,4L4,2L6,2L6,0Z" fill="#E8E2D6"/><path d="M8,2L288,2L290,2L290,4L292,4L292,6L294,6L294,8L294,190L292,190L292,192L290,192L290,194L288,194L288,196L8,196L6,196L6,194L4,194L4,192L2,192L2,190L2,8L4,8L4,6L6,6L6,4L8,4L8,2Z" fill="#FAF8F3"/>
   <rect x="4" y="4" width="288" height="190" fill="url(#pg-light-3)"/>
-  <path d="M8 16V8H16M280 8H288V16M8 180V188H16M280 188H288V180" stroke="#4E9AD9" stroke-width="1.5" stroke-linecap="square" fill="none" opacity="0.65"/>
-  <rect x="10" y="2" width="276" height="3" fill="#4E9AD9" opacity="0.9"/>
+  <path d="M8 16V8H16M280 8H288V16M8 180V188H16M280 188H288V180" stroke="#B9B2A6" stroke-width="1.5" stroke-linecap="square" fill="none" opacity="0.75"/>
+  <rect x="10" y="2" width="276" height="2" fill="#CC785C" opacity="0.85"/>
   <path d="M20,18L52,18L53,18L53,19L54,19L54,20L54,52L53,52L53,53L52,53L52,54L20,54L19,54L19,53L18,53L18,52L18,20L19,20L19,19L20,19L20,18Z" fill="#E8E2D6"/>
   <path d="M21,19L51,19L52,19L52,20L53,20L53,21L53,51L52,51L52,52L51,52L51,53L21,53L20,53L20,52L19,52L19,51L19,21L20,21L20,20L21,20L21,19Z" fill="#F7F3EC"/>
   <g class="px" style="animation-delay:0.12s"><path d="M30 24h2v2h-2ZM42 24h2v2h-2ZM44 36h2v2h-2ZM42 40h2v2h-2ZM36 42h2v2h-2ZM40 42h2v2h-2ZM34 44h2v2h-2Z" fill="#F1CAA9"/><path d="M36 24h2v2h-2ZM44 26h2v2h-2ZM32 30h2v2h-2ZM34 30h2v2h-2ZM38 30h2v2h-2ZM40 30h2v2h-2ZM38 38h2v2h-2ZM40 38h2v2h-2ZM34 42h2v2h-2ZM28 44h2v2h-2ZM44 44h2v2h-2Z" fill="#E3A09E"/><path d="M28 26h2v2h-2ZM34 26h2v2h-2ZM36 26h2v2h-2ZM40 26h2v2h-2ZM28 30h2v2h-2ZM44 30h2v2h-2ZM28 32h2v2h-2ZM44 32h2v2h-2ZM28 34h2v2h-2ZM44 34h2v2h-2ZM28 36h2v2h-2ZM42 36h2v2h-2ZM30 40h2v2h-2ZM32 42h2v2h-2ZM38 42h2v2h-2ZM36 44h2v2h-2Z" fill="#F29257"/><path d="M30 26h2v2h-2ZM38 26h2v2h-2ZM42 26h2v2h-2ZM28 28h2v2h-2ZM44 28h2v2h-2ZM34 34h2v2h-2ZM38 34h2v2h-2ZM36 36h2v2h-2ZM30 38h2v2h-2ZM42 38h2v2h-2ZM40 40h2v2h-2ZM32 46h2v2h-2Z" fill="#E3672F"/><path d="M32 26h2v2h-2ZM32 40h2v2h-2ZM26 44h2v2h-2ZM46 44h2v2h-2ZM26 46h2v2h-2ZM28 46h2v2h-2ZM34 46h2v2h-2ZM36 46h2v2h-2ZM38 46h2v2h-2ZM44 46h2v2h-2ZM46 46h2v2h-2Z" fill="#E56F62"/><path d="M30 28h2v2h-2ZM34 28h2v2h-2ZM38 28h2v2h-2ZM40 28h2v2h-2ZM42 28h2v2h-2Z" fill="#849FF4"/><path d="M32 28h2v2h-2ZM32 38h2v2h-2Z" fill="#7D8FEF"/><path d="M36 28h2v2h-2ZM32 34h2v2h-2Z" fill="#98C2FF"/><path d="M36 30h2v2h-2ZM34 36h2v2h-2Z" fill="#CCABD2"/><path d="M34 32h2v2h-2ZM38 32h2v2h-2Z" fill="#B84E52"/><path d="M36 32h2v2h-2ZM36 34h2v2h-2ZM30 46h2v2h-2ZM40 46h2v2h-2ZM42 46h2v2h-2Z" fill="#E93115"/><path d="M30 36h2v2h-2Z" fill="#AC87A3"/><path d="M32 36h2v2h-2Z" fill="#617CE7"/><path d="M38 36h2v2h-2Z" fill="#B05A88"/><path d="M36 38h2v2h-2ZM36 40h2v2h-2Z" fill="#B0AD31"/></g>
   <path d="M64 18h4v2h-4ZM74 18h4v2h-4ZM84 18h8v2h-8ZM64 20h6v2h-6ZM74 20h4v2h-4ZM82 20h4v2h-4ZM64 22h6v2h-6ZM72 22h6v2h-6ZM82 22h4v2h-4ZM64 24h6v2h-6ZM72 24h6v2h-6ZM64 26h2v2h-2ZM68 26h6v2h-6ZM76 26h2v2h-2ZM64 28h2v2h-2ZM68 28h6v2h-6ZM76 28h2v2h-2ZM64 30h2v2h-2ZM70 30h4v2h-4ZM64 32h2v2h-2ZM70 32h2v2h-2Z" fill="#1B1A17" class="px" style="animation-delay:0.12s"/><path d="M96 18h8v2h-8ZM104 18h4v2h-4ZM88 20h4v2h-4ZM96 20h4v2h-4ZM96 22h4v2h-4ZM82 24h8v2h-8ZM90 24h2v2h-2ZM96 24h8v2h-8ZM104 24h2v2h-2ZM86 26h8v2h-8ZM96 26h4v2h-4ZM82 28h2v2h-2ZM90 28h4v2h-4ZM96 28h4v2h-4ZM76 30h2v2h-2ZM82 30h4v2h-4ZM88 30h6v2h-6ZM96 30h8v2h-8ZM76 32h2v2h-2ZM84 32h8v2h-8ZM96 32h8v2h-8Z" fill="#1B1A17" class="px" style="animation-delay:0.18s"/><path d="M112 18h8v2h-8ZM132 18h4v2h-4ZM110 20h6v2h-6ZM118 20h4v2h-4ZM132 20h4v2h-4ZM110 22h4v2h-4ZM110 24h4v2h-4ZM110 26h4v2h-4ZM110 28h4v2h-4ZM120 28h2v2h-2ZM104 30h2v2h-2ZM112 30h8v2h-8ZM120 30h2v2h-2ZM104 32h4v2h-4ZM114 32h6v2h-6Z" fill="#1B1A17" class="px" style="animation-delay:0.24s"/><path d="M140 18h4v2h-4ZM140 20h4v2h-4ZM132 22h6v2h-6ZM140 22h4v2h-4ZM148 22h8v2h-8ZM132 24h6v2h-6ZM140 24h4v2h-4ZM146 24h4v2h-4ZM154 24h4v2h-4ZM132 26h2v2h-2ZM136 26h8v2h-8ZM146 26h4v2h-4ZM132 28h2v2h-2ZM138 28h6v2h-6ZM146 28h4v2h-4ZM132 30h2v2h-2ZM138 30h6v2h-6ZM146 30h8v2h-8ZM132 32h2v2h-2ZM140 32h4v2h-4Z" fill="#1B1A17" class="px" style="animation-delay:0.30s"/><path d="M168 18h2v2h-2ZM174 18h4v2h-4ZM160 20h4v2h-4ZM168 20h2v2h-2ZM174 20h2v2h-2ZM158 22h6v2h-6ZM168 22h2v2h-2ZM172 22h8v2h-8ZM160 24h4v2h-4ZM166 24h4v2h-4ZM172 24h4v2h-4ZM154 26h4v2h-4ZM160 26h4v2h-4ZM166 26h4v2h-4ZM174 26h2v2h-2ZM154 28h4v2h-4ZM160 28h4v2h-4ZM166 28h4v2h-4ZM154 30h2v2h-2ZM160 30h4v2h-4ZM166 30h4v2h-4ZM148 32h6v2h-6ZM160 32h4v2h-4ZM168 32h2v2h-2Z" fill="#1B1A17" class="px" style="animation-delay:0.36s"/><path d="M180 22h2v2h-2ZM186 22h4v2h-4ZM180 24h2v2h-2ZM186 24h4v2h-4ZM180 26h4v2h-4ZM186 26h2v2h-2ZM174 28h2v2h-2ZM182 28h6v2h-6ZM174 30h2v2h-2ZM182 30h4v2h-4ZM174 32h2v2h-2ZM182 32h4v2h-4ZM182 34h4v2h-4ZM180 36h4v2h-4Z" fill="#1B1A17" class="px" style="animation-delay:0.42s"/>
-  <text class="k" x="64" y="52" font-size="9" letter-spacing="1.05" fill="#4E9AD9">PARENT ALERTS</text>
+  <text class="k" x="64" y="52" font-size="9" letter-spacing="1.05" fill="#A9583E">PARENT ALERTS</text>
   <path d="M252,18L276,18L277,18L277,19L278,19L278,20L278,36L277,36L277,37L276,37L276,38L252,38L251,38L251,37L250,37L250,36L250,20L251,20L251,19L252,19L252,18Z" fill="#E8E2D6"/>
   <path d="M253,19L275,19L276,19L276,20L277,20L277,21L277,35L276,35L276,36L275,36L275,37L253,37L252,37L252,36L251,36L251,35L251,21L252,21L252,20L253,20L253,19Z" fill="#F4EFE5"/>
   <text class="k" x="264" y="31" text-anchor="middle" font-size="9" letter-spacing="0.8" fill="#8A8377">04</text>
@@ -36,7 +36,7 @@
   <path d="M21,153L111,153L112,153L112,154L113,154L113,155L113,173L112,173L112,174L111,174L111,175L21,175L20,175L20,174L19,174L19,173L19,155L20,155L20,154L21,154L21,153Z" fill="#F4EFE5"/>
   <rect x="26" y="162" width="4" height="4" fill="#8A8377"/>
   <text class="k" x="72" y="167.5" text-anchor="middle" font-size="9.5" fill="#1B1A17">JavaScript</text>
-  <path d="M124,152L202,152L203,152L203,153L204,153L204,154L204,174L203,174L203,175L202,175L202,176L124,176L123,176L123,175L122,175L122,174L122,154L123,154L123,153L124,153L124,152Z" fill="#4E9AD9" opacity="0.14"/>
-  <rect x="130" y="161" width="5" height="5" fill="#4E9AD9"><animate attributeName="opacity" values="1;.3;1" dur="2.2s" repeatCount="indefinite"/></rect>
-  <text class="k" x="169" y="167.5" text-anchor="middle" font-size="9.5" fill="#4E9AD9">Live -&gt;</text>
+  <path d="M124,152L202,152L203,152L203,153L204,153L204,154L204,174L203,174L203,175L202,175L202,176L124,176L123,176L123,175L122,175L122,174L122,154L123,154L123,153L124,153L124,152Z" fill="#CC785C" opacity="0.14"/>
+  <rect x="130" y="161" width="5" height="5" fill="#CC785C"><animate attributeName="opacity" values="1;.3;1" dur="2.2s" repeatCount="indefinite"/></rect>
+  <text class="k" x="169" y="167.5" text-anchor="middle" font-size="9.5" fill="#A9583E">Live -&gt;</text>
 </svg>

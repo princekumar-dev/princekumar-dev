@@ -36,7 +36,7 @@ const ICON = 28;
 const GAP = 12;
 const ICONS_X = 148;
 
-const CAT_COLORS = ["#CC785C", "#5DB872", "#60A5FA", "#E8A55A"];
+const CAT_COLORS = ["#CC785C", "#8E8B82", "#8E8B82", "#8E8B82"];
 
 const textW = (s, size) => s.length * size * 0.62;
 
@@ -72,11 +72,11 @@ function stackBadge(x, y, t) {
     "................",
   ];
   const pal = {
-    B: "#60A5FA",
+    B: "#8E8B82",
     G: t.key === "dark" ? "#3A352E" : "#2B2823",
     C: "#16181D",
     R: "#CC785C",
-    Y: "#E8A55A",
+    Y: "#E5A183",
   };
   return (
     `<path d="${framePath(x, y, 52, 52, 1, 2)}" fill="${t.panelEdge}"/>` +
@@ -87,14 +87,10 @@ function stackBadge(x, y, t) {
 
 /* 6x6 colored pixel category icons */
 const CAT_ICONS = [
-  // FRONTEND: coral browser
   { rows: ["RRRRRR", "R....R", "R.CC.R", "R....R", "RRRRRR", "......"], pal: { R: "#CC785C", C: "#E5A183" } },
-  // BACKEND: emerald server stack
-  { rows: ["GGGGGG", "G.YY.G", "GGGGGG", "......", "GGGGGG", "G.YY.G"], pal: { G: "#5DB872", Y: "#FDE68A" } },
-  // DATABASES: blue cylinder
-  { rows: [".BBBB.", "BCCCCB", "BBBBBB", "BCCCCB", ".BBBB.", "......"], pal: { B: "#60A5FA", C: "#BFDBFE" } },
-  // TOOLS: amber wrench/gear
-  { rows: ["..YY..", ".YYYY.", "YY..YY", "YY..YY", ".YYYY.", "..YY.."], pal: { Y: "#E8A55A" } },
+  { rows: ["GGGGGG", "G.YY.G", "GGGGGG", "......", "GGGGGG", "G.YY.G"], pal: { G: "#8E8B82", Y: "#E5A183" } },
+  { rows: [".BBBB.", "BCCCCB", "BBBBBB", "BCCCCB", ".BBBB.", "......"], pal: { B: "#8E8B82", C: "#D8CEBC" } },
+  { rows: ["..YY..", ".YYYY.", "YY..YY", "YY..YY", ".YYYY.", "..YY.."], pal: { Y: "#8E8B82" } },
 ];
 
 const { icons: PIXEL_ICONS } = JSON.parse(readFileSync(join(HERE, "pixel-icons.json"), "utf8"));

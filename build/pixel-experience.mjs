@@ -29,9 +29,7 @@ const CX0 = L + 44;
 const STEP = 160;
 const TOP = 128;
 
-const GREEN = "#5DB872";
-const GREEN_INK = "#102416";
-const ROLE_COLORS = ["#CC785C", "#5DB872", "#60A5FA", "#E8A55A"];
+const ROLE_COLORS = ["#CC785C", "#8E8B82", "#8E8B82", "#8E8B82"];
 
 const ADV = { body: 0.52, strong: 0.6 };
 
@@ -93,8 +91,8 @@ function expBadge(x, y, t) {
     C: "#8E8B82",
     R: "#CC785C",
     D: "#9E533B",
-    Y: "#E8A55A",
-    G: "#FDE68A",
+    Y: "#E5A183",
+    G: "#FAF8F3",
   };
   return (
     `<path d="${framePath(x, y, 52, 52, 1, 2)}" fill="${t.panelEdge}"/>` +
@@ -103,9 +101,8 @@ function expBadge(x, y, t) {
   );
 }
 
-/* 10x10 colored pixel icons for each of the 4 roles */
+/* 10x10 soft-monochrome + terracotta pixel icons for each of the 4 roles */
 const ROLE_ICONS = [
-  // 0: Microsoft AI Club (4-pane AI window)
   {
     rows: [
       "RRRR.GGGG.",
@@ -119,9 +116,8 @@ const ROLE_ICONS = [
       "BBBB.YYYY.",
       "..........",
     ],
-    pal: { R: "#CC785C", G: "#5DB872", B: "#60A5FA", Y: "#E8A55A" },
+    pal: { R: "#CC785C", G: "#8E8B82", B: "#6C665C", Y: "#E5A183" },
   },
-  // 1: Elevate Labs (ML growth chart)
   {
     rows: [
       ".......GG.",
@@ -135,9 +131,8 @@ const ROLE_ICONS = [
       "..........",
       "..........",
     ],
-    pal: { G: "#5DB872", R: "#CC785C" },
+    pal: { G: "#8E8B82", R: "#CC785C" },
   },
-  // 2: Zeptoware Systems (AI/data chip)
   {
     rows: [
       "..B..B..B.",
@@ -151,9 +146,8 @@ const ROLE_ICONS = [
       "..B..B..B.",
       "..........",
     ],
-    pal: { B: "#60A5FA", C: "#3B82F6", Y: "#E8A55A", G: "#FDE68A" },
+    pal: { B: "#6C665C", C: "#8E8B82", Y: "#CC785C", G: "#E5A183" },
   },
-  // 3: Empower Software Hub (Web dev code brackets)
   {
     rows: [
       "..........",
@@ -167,7 +161,7 @@ const ROLE_ICONS = [
       "..........",
       "..........",
     ],
-    pal: { Y: "#E8A55A", R: "#CC785C" },
+    pal: { Y: "#8E8B82", R: "#CC785C" },
   },
 ];
 
@@ -193,30 +187,30 @@ function entry(x0, y0, e, i, grid, accentCol) {
   );
   if (e.current) {
     out.push(
-      `<rect x="${dx + 9}" y="${y0 + 8}" width="6" height="6" fill="${GREEN}">` +
+      `<rect x="${dx + 9}" y="${y0 + 8}" width="6" height="6" fill="${t.accent}">` +
         `<animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></rect>`,
       `<text class="k" x="${dx + 19 + (dw - 22) / 2}" y="${y0 + 14.5}" text-anchor="middle" font-size="9.5" letter-spacing="0.5" fill="${t.key === "dark" ? "#F4F1EA" : accentCol}">${esc(e.duration)}</text>`,
     );
   } else {
     out.push(
-      `<text class="k" x="${dx + dw / 2}" y="${y0 + 14.5}" text-anchor="middle" font-size="9.5" letter-spacing="0.5" fill="${t.key === "dark" ? "#F4F1EA" : accentCol}">${esc(e.duration)}</text>`,
+      `<text class="k" x="${dx + dw / 2}" y="${y0 + 14.5}" text-anchor="middle" font-size="9.5" letter-spacing="0.5" fill="${t.key === "dark" ? "#CFC9BE" : "#5F5A51"}">${esc(e.duration)}</text>`,
     );
   }
 
   /* Role title */
   out.push(
-    `<text class="k" x="${x0}" y="${y0 + 39}" font-size="12.5" letter-spacing="0.2" fill="${t.key === "dark" ? "#E5A183" : accentCol}">${esc(e.position)}</text>`,
+    `<text class="k" x="${x0}" y="${y0 + 39}" font-size="12.5" letter-spacing="0.2" fill="${e.current ? t.accentText : t.muted}">${esc(e.position)}</text>`,
   );
 
-  /* Award badge with pixel star */
+  /* Award badge with soft warm monochrome + terracotta star */
   if (e.award) {
     const lbl = e.award.toUpperCase();
     const aw = Math.round(textW(lbl, 9) + 38);
     const ax = R - 14 - aw;
     out.push(
-      `<path d="${framePath(ax, y0 + 26, aw, 20, 1, 2)}" fill="${GREEN}" opacity="0.92"/>`,
-      `<rect x="${ax + 9}" y="${y0 + 33}" width="6" height="6" fill="#FDE68A"/>`,
-      `<text class="k" x="${ax + 20 + (aw - 24) / 2}" y="${y0 + 39}" text-anchor="middle" font-size="9" letter-spacing="0.6" fill="${GREEN_INK}">${esc(lbl)}</text>`,
+      `<path d="${framePath(ax, y0 + 26, aw, 20, 1, 2)}" fill="${t.accent}" opacity="${t.key === "dark" ? "0.24" : "0.14"}"/>`,
+      `<rect x="${ax + 9}" y="${y0 + 33}" width="6" height="6" fill="${t.accent}"/>`,
+      `<text class="k" x="${ax + 20 + (aw - 24) / 2}" y="${y0 + 39}" text-anchor="middle" font-size="9" letter-spacing="0.6" fill="${t.accentText}">${esc(lbl)}</text>`,
     );
   }
 
