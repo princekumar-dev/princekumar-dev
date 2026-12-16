@@ -15,16 +15,24 @@ OUT = os.path.join(HERE, "pixel-icons.json")
 CELL = 128
 COLS = 5
 GRID = 16
-BG = (247, 243, 236)  # #F7F3EC
+# The sheet is painted on #F7F3EC — that is the colour the margin trim has to
+# compare against, because it runs before desaturation.
+BG_RGB = (247, 243, 236)
+# ...while the pixel grid itself is greyscale, so the backdrop it has to drop
+# is PIL's L of the same cream: 0.299/0.587/0.114 over (247,243,236) -> 243.
+BG = (243, 243, 243)
+# 8, not 12: greyscale white (255) sits exactly 12 away from the backdrop and
+# must survive, or the white parts of a logo punch through to the tile.
+TOL = 8
 
 
 def is_bg(r, g, b):
-    return abs(r - BG[0]) <= 12 and abs(g - BG[1]) <= 12 and abs(b - BG[2]) <= 12
+    return abs(r - BG[0]) <= TOL and abs(g - BG[1]) <= TOL and abs(b - BG[2]) <= TOL
 
 
 def pixelate_cell(tile):
-    # Trim background margins around the logo
-    bg_img = Image.new("RGB", tile.size, BG)
+    # Trim background margins around the logo (against the cream it was painted on)
+    bg_img = Image.new("RGB", tile.size, BG_RGB)
     diff = ImageChops.difference(tile, bg_img).convert("L")
     bbox = diff.point(lambda v: 255 if v > 14 else 0).getbbox()
     if bbox:
@@ -33,12 +41,16 @@ def pixelate_cell(tile):
     # Pad to square on BG so aspect ratio is preserved
     w, h = tile.size
     side = max(w, h)
-    sq = Image.new("RGB", (side, side), BG)
+    sq = Image.new("RGB", (side, side), BG_RGB)
     sq.paste(tile, ((side - w) // 2, (side - h) // 2))
 
     # Downsample to 16x16 with mild sharpening so edges stay crisp
     small = sq.resize((GRID, GRID), Image.Resampling.LANCZOS)
     small = small.filter(ImageFilter.UnsharpMask(radius=0.8, percent=110, threshold=2))
+
+    # Drop the hue: one tonal ladder per logo, so twenty-one marks read as
+    # one system instead of twenty-one brands
+    small = small.convert("L").convert("RGB")
 
     # Quantize to 16 colors per icon
     q = small.quantize(colors=16, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)

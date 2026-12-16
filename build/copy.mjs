@@ -29,7 +29,7 @@ export const PROJECTS = [
     status: "Live",
     live: "https://msec-campusserve.vercel.app",
     repo: "https://github.com/princekumar-dev/Campus-servre--2",
-    accent: "#0F766E",
+    accent: "#606060",
     mark: "building",
     /* MSEC products carry the college crest rather than a monoline glyph —
        it separates the institution's software from the personal builds. */
@@ -45,7 +45,7 @@ export const PROJECTS = [
     status: "Live",
     live: "https://msec-academics.vercel.app",
     repo: "https://github.com/princekumar-dev/Academics--2",
-    accent: "#A96D0C",
+    accent: "#737373",
     mark: "cap",
     logo: true,
     alt: "MSEC Academics — academic management system for marksheets and reports",
@@ -59,7 +59,7 @@ export const PROJECTS = [
     status: "Live",
     live: "https://msec-connect.vercel.app/",
     repo: "https://github.com/princekumar-dev/Connect",
-    accent: "#2B7FD4",
+    accent: "#737373",
     mark: "calendar",
     logo: true,
     alt: "MSEC Connect — venue booking for seminar halls and auditoriums",
@@ -75,7 +75,7 @@ export const PROJECTS = [
     repo: "https://github.com/princekumar-dev/MSEC-Notify",
     /* lightened off the slate it used to wear: the other five cards are all
        light-forward, and this one read as the odd dark one out */
-    accent: "#4E9AD9",
+    accent: "#8E8E8E",
     mark: "bell",
     logo: true,
     alt: "MSEC Notify — leave and late-attendance parent alert system",
@@ -90,11 +90,11 @@ export const PROJECTS = [
     live: "https://github.com/princekumar-dev/Logipilot",
     repo: "https://github.com/princekumar-dev/Logipilot",
     /* rose, as the project presents itself — deliberately a red-ward coral
-       rather than the README's own terracotta #CC785C, which is warmer and
+       rather than the README's own terracotta #888888, which is warmer and
        already carries the page chrome */
-    accent: "#C0483F",
+    accent: "#616161",
     mark: "shield",
-    icon: { from: "#FCE8E4", to: "#F6C6BE", mark: "#DD5F55" },
+    icon: { from: "#ECECEC", to: "#D0D0D0", mark: "#797979" },
     alt: "LogiPilot — AI logistics platform for delay prediction and route optimisation",
   },
   {
@@ -107,9 +107,9 @@ export const PROJECTS = [
     live: "https://busy-bot-eight.vercel.app",
     repo: "https://github.com/princekumar-dev/Busy_Bot",
     /* emerald, matching the app icon, replacing the olive it used to wear */
-    accent: "#2F8F4E",
+    accent: "#767676",
     mark: "bot",
-    icon: { from: "#7FE39B", to: "#2BB65C", mark: "#0E1F16" },
+    icon: { from: "#C9C9C9", to: "#929292", mark: "#1B1B1B" },
     alt: "BusyBot — AI auto-reply assistant",
   },
 ];

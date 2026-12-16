@@ -45,7 +45,7 @@ function mapColor(cellPos, idx, t) {
     const hex = palette[idx];
     const r = parseInt(hex.slice(1, 3), 16);
     const g = parseInt(hex.slice(3, 5), 16);
-    return r - g > 8 ? "#241E19" : "#1A1815";
+    return r - g > 8 ? "#1F1F1F" : "#181818";
   }
   return palette[idx];
 }
@@ -107,21 +107,21 @@ function buildCrest(t) {
   const traveler =
     `<g>` +
     `<animateTransform attributeName="transform" type="translate" values="${animValues}" dur="8s" repeatCount="indefinite" calcMode="linear"/>` +
-    `<rect x="-8" y="-8" width="16" height="16" fill="#CC785C" opacity="0.35">` +
+    `<rect x="-8" y="-8" width="16" height="16" fill="#6E6E6E" opacity="0.35">` +
     `<animate attributeName="opacity" values="0.2;0.55;0.2" dur="1.2s" repeatCount="indefinite"/></rect>` +
-    `<rect x="-5" y="-5" width="10" height="10" fill="#181715"/>` +
-    `<rect x="-3" y="-3" width="6" height="6" fill="#FDE68A"/>` +
+    `<rect x="-5" y="-5" width="10" height="10" fill="#171717"/>` +
+    `<rect x="-3" y="-3" width="6" height="6" fill="#E4E4E4"/>` +
     `</g>`;
 
   /* Rocket exhaust & trophy pixel sparkles */
   const sparks =
-    `<rect x="516" y="366" width="8" height="6" fill="#F59E0B" opacity="0.85">` +
+    `<rect x="516" y="366" width="8" height="6" fill="#A6A6A6" opacity="0.85">` +
     `<animate attributeName="opacity" values="0.9;0.25;0.9" dur="0.7s" repeatCount="indefinite"/></rect>` +
-    `<rect x="524" y="368" width="6" height="6" fill="#CC785C" opacity="0.85">` +
+    `<rect x="524" y="368" width="6" height="6" fill="#6E6E6E" opacity="0.85">` +
     `<animate attributeName="opacity" values="0.3;0.95;0.3" dur="0.7s" repeatCount="indefinite"/></rect>` +
-    `<rect x="366" y="294" width="4" height="4" fill="#FDE68A">` +
+    `<rect x="366" y="294" width="4" height="4" fill="#E4E4E4">` +
     `<animate attributeName="opacity" values="1;0.15;1" dur="1.8s" repeatCount="indefinite"/></rect>` +
-    `<rect x="416" y="286" width="4" height="4" fill="#FDE68A">` +
+    `<rect x="416" y="286" width="4" height="4" fill="#E4E4E4">` +
     `<animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/></rect>`;
 
   const brackets =

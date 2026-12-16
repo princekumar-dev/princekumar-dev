@@ -9,8 +9,8 @@
       .px{animation:px-in .28s cubic-bezier(.22,1,.36,1) both}
       @media (prefers-reduced-motion:reduce){.px{animation:none}}
   </style>
-  <path d="M2,0L120,0L121,0L121,1L122,1L122,2L122,22L121,22L121,23L120,23L120,24L2,24L1,24L1,23L0,23L0,22L0,2L1,2L1,1L2,1L2,0Z" fill="#34302A"/>
-  <path d="M3,1L119,1L120,1L120,2L121,2L121,3L121,21L120,21L120,22L119,22L119,23L3,23L2,23L2,22L1,22L1,21L1,3L2,3L2,2L3,2L3,1Z" fill="#221F1B"/>
-  <rect x="8" y="10" width="4" height="4" fill="#CC785C"/>
-  <text class="k" x="17" y="15.5" font-size="9" letter-spacing="0.4" fill="#F4F1EA">04 EXPERIENCE</text>
+  <path d="M2,0L120,0L121,0L121,1L122,1L122,2L122,22L121,22L121,23L120,23L120,24L2,24L1,24L1,23L0,23L0,22L0,2L1,2L1,1L2,1L2,0Z" fill="#333333"/>
+  <path d="M3,1L119,1L120,1L120,2L121,2L121,3L121,21L120,21L120,22L119,22L119,23L3,23L2,23L2,22L1,22L1,21L1,3L2,3L2,2L3,2L3,1Z" fill="#1E1E1E"/>
+  <rect x="8" y="10" width="4" height="4" fill="#EDEDEB"/>
+  <text class="k" x="17" y="15.5" font-size="9" letter-spacing="0.4" fill="#F4F4F4">04 EXPERIENCE</text>
 </svg>

@@ -29,7 +29,6 @@ const CX0 = L + 44;
 const STEP = 160;
 const TOP = 128;
 
-const ROLE_COLORS = ["#CC785C", "#8E8B82", "#8E8B82", "#8E8B82"];
 
 const ADV = { body: 0.52, strong: 0.6 };
 
@@ -87,12 +86,12 @@ function expBadge(x, y, t) {
     "................",
   ];
   const pal = {
-    B: t.key === "dark" ? "#3A352E" : "#2B2823",
-    C: "#8E8B82",
-    R: "#CC785C",
-    D: "#9E533B",
-    Y: "#E5A183",
-    G: "#FAF8F3",
+    B: t.key === "dark" ? "#363636" : "#282828",
+    C: "#8B8B8B",
+    R: "#6E6E6E",
+    D: "#616161",
+    Y: "#ADADAD",
+    G: "#F8F8F8",
   };
   return (
     `<path d="${framePath(x, y, 52, 52, 1, 2)}" fill="${t.panelEdge}"/>` +
@@ -116,7 +115,7 @@ const ROLE_ICONS = [
       "BBBB.YYYY.",
       "..........",
     ],
-    pal: { R: "#CC785C", G: "#8E8B82", B: "#6C665C", Y: "#E5A183" },
+    pal: { R: "#6E6E6E", G: "#8B8B8B", B: "#676767", Y: "#ADADAD" },
   },
   {
     rows: [
@@ -131,7 +130,7 @@ const ROLE_ICONS = [
       "..........",
       "..........",
     ],
-    pal: { G: "#8E8B82", R: "#CC785C" },
+    pal: { G: "#8B8B8B", R: "#6E6E6E" },
   },
   {
     rows: [
@@ -146,7 +145,7 @@ const ROLE_ICONS = [
       "..B..B..B.",
       "..........",
     ],
-    pal: { B: "#6C665C", C: "#8E8B82", Y: "#CC785C", G: "#E5A183" },
+    pal: { B: "#676767", C: "#8B8B8B", Y: "#6E6E6E", G: "#ADADAD" },
   },
   {
     rows: [
@@ -161,7 +160,7 @@ const ROLE_ICONS = [
       "..........",
       "..........",
     ],
-    pal: { Y: "#8E8B82", R: "#CC785C" },
+    pal: { Y: "#8B8B8B", R: "#6E6E6E" },
   },
 ];
 
@@ -189,11 +188,11 @@ function entry(x0, y0, e, i, grid, accentCol) {
     out.push(
       `<rect x="${dx + 9}" y="${y0 + 8}" width="6" height="6" fill="${t.accent}">` +
         `<animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></rect>`,
-      `<text class="k" x="${dx + 19 + (dw - 22) / 2}" y="${y0 + 14.5}" text-anchor="middle" font-size="9.5" letter-spacing="0.5" fill="${t.key === "dark" ? "#F4F1EA" : accentCol}">${esc(e.duration)}</text>`,
+      `<text class="k" x="${dx + 19 + (dw - 22) / 2}" y="${y0 + 14.5}" text-anchor="middle" font-size="9.5" letter-spacing="0.5" fill="${t.key === "dark" ? "#F1F1F1" : accentCol}">${esc(e.duration)}</text>`,
     );
   } else {
     out.push(
-      `<text class="k" x="${dx + dw / 2}" y="${y0 + 14.5}" text-anchor="middle" font-size="9.5" letter-spacing="0.5" fill="${t.key === "dark" ? "#CFC9BE" : "#5F5A51"}">${esc(e.duration)}</text>`,
+      `<text class="k" x="${dx + dw / 2}" y="${y0 + 14.5}" text-anchor="middle" font-size="9.5" letter-spacing="0.5" fill="${t.key === "dark" ? "#C9C9C9" : "#5A5A5A"}">${esc(e.duration)}</text>`,
     );
   }
 
@@ -280,7 +279,7 @@ function card(theme) {
   EXPERIENCE.forEach((e, i) => {
     const y0 = TOP + i * STEP;
     const nodeY = y0 + 14;
-    const col = ROLE_COLORS[i % ROLE_COLORS.length];
+    const col = i === 0 ? t.accent : t.muted;
 
     if (e.current) {
       parts.push(

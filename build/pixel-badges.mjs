@@ -34,7 +34,7 @@ const ICONS = {
       "WWWWWWWW",
       "........",
     ],
-    pal: { W: "#FAF8F3" },
+    pal: { W: "#F8F8F8" },
   },
   github: {
     rows: [
@@ -47,7 +47,7 @@ const ICONS = {
       ".W.WW.W.",
       "........",
     ],
-    pal: { W: "#FAF8F3" },
+    pal: { W: "#F8F8F8" },
   },
   linkedin: {
     rows: [
@@ -60,7 +60,7 @@ const ICONS = {
       "BW.BW.WB",
       "BBBBBBBB",
     ],
-    pal: { B: "#6C665C", W: "#FAF8F3" },
+    pal: { B: "#676767", W: "#F8F8F8" },
   },
   email: {
     rows: [
@@ -73,7 +73,7 @@ const ICONS = {
       "RRRRRRRR",
       "........",
     ],
-    pal: { R: "#CC785C", W: "#FAF8F3" },
+    pal: { R: "#6E6E6E", W: "#F8F8F8" },
   },
   sponsor: {
     rows: [
@@ -86,7 +86,7 @@ const ICONS = {
       "...RR...",
       "........",
     ],
-    pal: { R: "#CC785C" },
+    pal: { R: "#6E6E6E" },
   },
   coffee: {
     rows: [
@@ -99,7 +99,7 @@ const ICONS = {
       ".CCCCCC.",
       "........",
     ],
-    pal: { C: "#8E8B82", W: "#CC785C" },
+    pal: { C: "#8B8B8B", W: "#6E6E6E" },
   },
   instagram: {
     rows: [
@@ -112,7 +112,7 @@ const ICONS = {
       ".RRRRRR.",
       "........",
     ],
-    pal: { R: "#8E8B82", Y: "#B9B2A6", W: "#FAF8F3" },
+    pal: { R: "#8B8B8B", Y: "#B3B3B3", W: "#F8F8F8" },
   },
 };
 
@@ -132,9 +132,14 @@ function buildButton(t, b) {
   const labelW = Math.round(b.label.length * 7.6);
   const W = 12 + 16 + 8 + labelW + 14;
   const fill = b.primary ? t.accent : t.panel;
-  const edge = b.primary ? "#A9583E" : t.panelEdge;
-  const textCol = b.primary ? "#FAF8F3" : t.ink;
+  const edge = b.primary ? t.accentEdge : t.panelEdge;
+  const textCol = b.primary ? t.onAccent : t.ink;
   const iconSpec = ICONS[b.icon];
+  /* a primary button's glyph sits on the solid accent, so it takes the
+     accent's own foreground rather than the panel white */
+  const pal = b.primary
+    ? Object.fromEntries(Object.entries(iconSpec.pal).map(([k, v]) => [k, v === "#F8F8F8" ? t.onAccent : v]))
+    : iconSpec.pal;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(b.label)}">
   <style>
@@ -143,7 +148,7 @@ ${cardStyle()}
   <path d="${framePath(2, 3, W - 2, H - 3, 1, 2)}" fill="${t.shadow[0]}" opacity="${t.shadow[1]}"/>
   <path d="${framePath(0, 0, W - 2, H - 3, 1, 2)}" fill="${edge}"/>
   <path d="${framePath(2, 2, W - 6, H - 7, 1, 2)}" fill="${fill}"/>
-  ${sprite(iconSpec.rows, iconSpec.pal, 11, 8, 2)}
+  ${sprite(iconSpec.rows, pal, 11, 8, 2)}
   <text class="k" x="${11 + 16 + 8}" y="20" font-size="10.5" letter-spacing="0.4" fill="${textCol}">${esc(b.label)}</text>
 </svg>
 `;

@@ -33,7 +33,6 @@ const BAND1_H = 96;
 const BAND2_Y = 224;
 const BAND2_H = 104;
 
-const STAT_COLORS = ["#CC785C", "#8E8B82", "#8E8B82", "#8E8B82"];
 
 function sprite(rows, pal, x0, y0, cell = 2) {
   const out = [];
@@ -67,11 +66,11 @@ function analyticsBadge(x, y, t) {
     "................",
   ];
   const pal = {
-    G: t.key === "dark" ? "#3A352E" : "#2B2823",
-    C: "#16181D",
-    B: "#8E8B82",
-    R: "#CC785C",
-    Y: "#E5A183",
+    G: t.key === "dark" ? "#363636" : "#282828",
+    C: "#181818",
+    B: "#8B8B8B",
+    R: "#6E6E6E",
+    Y: "#ADADAD",
   };
   return (
     `<path d="${framePath(x, y, 52, 52, 1, 2)}" fill="${t.panelEdge}"/>` +
@@ -133,7 +132,7 @@ function buildCard(t) {
   let x = L;
   stats.forEach((s, i) => {
     const pw = base + (i === stats.length - 1 ? usable - base * stats.length : 0);
-    const col = STAT_COLORS[i % STAT_COLORS.length];
+    const col = i === 0 ? t.accent : t.muted;
     parts.push(
       panelBox(t, x, BAND1_Y, pw, BAND1_H),
       `<rect x="${x + 8}" y="${BAND1_Y + 2}" width="${pw - 16}" height="3" fill="${col}" opacity="0.9"/>`,

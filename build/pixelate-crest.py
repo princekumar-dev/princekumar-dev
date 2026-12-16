@@ -58,6 +58,8 @@ def main():
     im = Image.open(SRC).convert("RGB")
     small = im.resize((COLS, ROWS), Image.Resampling.LANCZOS)
     small = small.filter(ImageFilter.UnsharpMask(radius=1.0, percent=125, threshold=3))
+    # greyscale, like every other grid this build emits
+    small = small.convert("L").convert("RGB")
 
     bg_mask = flood_outer_bg(small)
 

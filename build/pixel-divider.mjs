@@ -18,9 +18,9 @@ const H = 24;
 const CELL = 4;
 const CX = W / 2;
 
-const ACCENT = "#CC785C";
-const SPARK = "#E5A183";
-const WING = "#9A948A";
+const ACCENT = "#6E6E6E";
+const SPARK = "#ADADAD";
+const WING = "#959595";
 
 /* the centre mark: a five-cell diamond, its heart one stop lighter */
 const DIAMOND = ["..#..", ".###.", "#####", ".###.", "..#.."];

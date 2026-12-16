@@ -133,8 +133,7 @@ ${TYPE_CSS}
     <text class="k" x="148" y="22" font-size="12.5" letter-spacing="0.5" fill="${t.ink}">${esc(s.cmd)}</text>
   </g>
   <g clip-path="url(#${s.slug}-o-${t.key})">
-    <text class="k" x="20" y="47" font-size="9.5" fill="${t.accent}">${esc(s.tag)}</text>
-    <text class="b" x="58" y="47" font-size="13" fill="${t.muted}">${esc(s.sub)}</text>
+    <text class="b" x="20" y="47" font-size="13" fill="${t.muted}"><tspan class="k" font-size="9.5" fill="${t.accent}">${esc(s.tag)}</tspan><tspan dx="10">${esc(s.sub)}</tspan></text>
   </g>
   ${pixelRule(t, 4, 62, W - 8)}
 </svg>

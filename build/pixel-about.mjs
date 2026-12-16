@@ -108,18 +108,18 @@ function terminalBadge(x, y) {
     "...BBBBBBBBBB...",
   ];
   const pal = {
-    B: t.key === "dark" ? "#3A352E" : "#2B2823",
-    S: "#16181D",
-    R: "#CC785C",
-    A: "#C6BBA6",
-    G: "#E5A183",
-    C: "#8E8B82",
+    B: t.key === "dark" ? "#363636" : "#282828",
+    S: "#181818",
+    R: "#6E6E6E",
+    A: "#BCBCBC",
+    G: "#ADADAD",
+    C: "#8B8B8B",
   };
   return (
     `<path d="${framePath(x, y, 52, 52, 1, 2)}" fill="${t.panelEdge}"/>` +
     `<path d="${framePath(x + 1, y + 1, 50, 50, 1, 2)}" fill="${t.panel}"/>` +
     sprite(rows, pal, x + 2, y + 2, 3) +
-    `<rect x="${x + 2 + 5 * 3}" y="${y + 2 + 8 * 3}" width="6" height="3" fill="#CC785C">` +
+    `<rect x="${x + 2 + 5 * 3}" y="${y + 2 + 8 * 3}" width="6" height="3" fill="#6E6E6E">` +
     `<animate attributeName="opacity" values="1;1;0.2;0.2;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.1s" repeatCount="indefinite"/>` +
     `</rect>`
   );
@@ -138,7 +138,7 @@ const HEADER_ICONS = {
       "BGGGGGG.",
       "........",
     ],
-    pal: { B: "#6C665C", C: "#181A1F", G: "#CC785C" },
+    pal: { B: "#676767", C: "#1A1A1A", G: "#6E6E6E" },
   },
   1: {
     rows: [
@@ -151,19 +151,19 @@ const HEADER_ICONS = {
       ".BBBBBB.",
       "........",
     ],
-    pal: { Y: "#CC785C", G: "#E5A183", B: "#6C665C" },
+    pal: { Y: "#6E6E6E", G: "#ADADAD", B: "#676767" },
   },
 };
 
 /* Bullet 5x5 soft-monochrome + terracotta pixel micro-icons */
 const BULLET_ICONS = [
-  { rows: ["..B..", ".BCB.", "BCRCB", ".BCB.", "..B.."], pal: { B: "#8E8B82", C: "#E5A183", R: "#CC785C" } },
-  { rows: ["RRRRR", "R...R", "RGGGR", "RRRRR", "....."], pal: { R: "#CC785C", G: "#B9B2A6" } },
-  { rows: ["A...A", ".R.R.", "..A..", ".R.R.", "A...A"], pal: { A: "#8E8B82", R: "#CC785C" } },
-  { rows: ["....G", "..G.G", "G.G.G", "G.G.G", "RRRRR"], pal: { G: "#8E8B82", R: "#CC785C" } },
-  { rows: ["YYYYY", "YGGGY", ".YYY.", "..Y..", ".BBB."], pal: { Y: "#CC785C", G: "#E5A183", B: "#6C665C" } },
-  { rows: ["G...G", "G..G.", "G.G..", "GG...", "G...."], pal: { G: "#8E8B82" } },
-  { rows: ["..RR.", ".RR..", "RRRR.", "..RR.", ".R..."], pal: { R: "#CC785C" } },
+  { rows: ["..B..", ".BCB.", "BCRCB", ".BCB.", "..B.."], pal: { B: "#8B8B8B", C: "#ADADAD", R: "#6E6E6E" } },
+  { rows: ["RRRRR", "R...R", "RGGGR", "RRRRR", "....."], pal: { R: "#6E6E6E", G: "#B3B3B3" } },
+  { rows: ["A...A", ".R.R.", "..A..", ".R.R.", "A...A"], pal: { A: "#8B8B8B", R: "#6E6E6E" } },
+  { rows: ["....G", "..G.G", "G.G.G", "G.G.G", "RRRRR"], pal: { G: "#8B8B8B", R: "#6E6E6E" } },
+  { rows: ["YYYYY", "YGGGY", ".YYY.", "..Y..", ".BBB."], pal: { Y: "#6E6E6E", G: "#ADADAD", B: "#676767" } },
+  { rows: ["G...G", "G..G.", "G.G..", "GG...", "G...."], pal: { G: "#8B8B8B" } },
+  { rows: ["..RR.", ".RR..", "RRRR.", "..RR.", ".R..."], pal: { R: "#6E6E6E" } },
 ];
 
 let t;

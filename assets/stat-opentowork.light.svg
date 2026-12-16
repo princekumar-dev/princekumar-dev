@@ -9,10 +9,10 @@
       .px{animation:px-in .28s cubic-bezier(.22,1,.36,1) both}
       @media (prefers-reduced-motion:reduce){.px{animation:none}}
   </style>
-  <path d="M2,0L118,0L119,0L119,1L120,1L120,2L120,24L119,24L119,25L118,25L118,26L2,26L1,26L1,25L0,25L0,24L0,2L1,2L1,1L2,1L2,0Z" fill="#CC785C" opacity="0.28"/>
-  <path d="M3,1L117,1L118,1L118,2L119,2L119,3L119,23L118,23L118,24L117,24L117,25L3,25L2,25L2,24L1,24L1,23L1,3L2,3L2,2L3,2L3,1Z" fill="#F4EFE5"/>
-  <rect x="10" y="10" width="6" height="6" fill="#CC785C">
+  <path d="M2,0L118,0L119,0L119,1L120,1L120,2L120,24L119,24L119,25L118,25L118,26L2,26L1,26L1,25L0,25L0,24L0,2L1,2L1,1L2,1L2,0Z" fill="#161615" opacity="0.28"/>
+  <path d="M3,1L117,1L118,1L118,2L119,2L119,3L119,23L118,23L118,24L117,24L117,25L3,25L2,25L2,24L1,24L1,23L1,3L2,3L2,2L3,2L3,1Z" fill="#F1F1F1"/>
+  <rect x="10" y="10" width="6" height="6" fill="#161615">
     <animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/>
   </rect>
-  <text class="k" x="22" y="16.5" font-size="9" letter-spacing="0.5" fill="#A9583E">OPEN TO WORK</text>
+  <text class="k" x="22" y="16.5" font-size="9" letter-spacing="0.5" fill="#3F3F3F">OPEN TO WORK</text>
 </svg>

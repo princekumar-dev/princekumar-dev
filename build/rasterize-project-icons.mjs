@@ -12,9 +12,9 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const HERE = dirname(fileURLToPath(import.meta.url));
 
 const LOGIPILOT = `<svg viewBox="0 0 128 128" width="128" height="128" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCE8E4"/><stop offset="1" stop-color="#F6C6BE"/></linearGradient></defs>
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ECECEC"/><stop offset="1" stop-color="#D0D0D0"/></linearGradient></defs>
   <rect width="128" height="128" fill="url(#g1)"/>
-  <g transform="translate(16 16) scale(4)" fill="none" stroke="#DD5F55" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(16 16) scale(4)" fill="none" stroke="#797979" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
     <path d="M12 2.9 4.6 5.7v6.1c0 4.4 3.1 8.1 7.4 9.8 4.3-1.7 7.4-5.4 7.4-9.8V5.7L12 2.9Z"/>
     <path d="M8.8 8.7v6.4h3.1"/>
     <path d="M13.7 15.1V8.7h2.1a2.25 2.25 0 0 1 0 4.5h-2.1"/>
@@ -22,14 +22,14 @@ const LOGIPILOT = `<svg viewBox="0 0 128 128" width="128" height="128" xmlns="ht
 </svg>`;
 
 const BUSYBOT = `<svg viewBox="0 0 128 128" width="128" height="128" xmlns="http://www.w3.org/2000/svg">
-  <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FE39B"/><stop offset="1" stop-color="#2BB65C"/></linearGradient></defs>
+  <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9C9C9"/><stop offset="1" stop-color="#929292"/></linearGradient></defs>
   <rect width="128" height="128" fill="url(#g2)"/>
-  <g transform="translate(16 16) scale(4)" fill="none" stroke="#0E1F16" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(16 16) scale(4)" fill="none" stroke="#1B1B1B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
     <rect x="4.3" y="8.7" width="15.4" height="11.2" rx="3.2"/>
     <path d="M12 5.6v3.1"/>
     <circle cx="12" cy="4.2" r="1.5"/>
-    <circle cx="9.4" cy="13.7" r="1.25" fill="#0E1F16" stroke="none"/>
-    <circle cx="14.6" cy="13.7" r="1.25" fill="#0E1F16" stroke="none"/>
+    <circle cx="9.4" cy="13.7" r="1.25" fill="#1B1B1B" stroke="none"/>
+    <circle cx="14.6" cy="13.7" r="1.25" fill="#1B1B1B" stroke="none"/>
     <path d="M9.9 17.2h4.2"/>
   </g>
 </svg>`;

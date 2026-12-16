@@ -27,43 +27,53 @@ export const ASSETS = join(ROOT, "assets");
 /* ------------------------------------------------------------------ *
  * Themes — the two README worlds. Cards are self-contained SVGs, so
  * every colour they need is a token here rather than an inherited one.
+ *
+ * The palette is strictly achromatic: every value is R=G=B, so hierarchy
+ * is carried by tone alone. `accent` is the strongest mark in each theme
+ * (near-black on paper, near-white on ink) and `onAccent` is what sits on
+ * top of it — primary buttons, the flagship badge, glyphs — so a solid
+ * accent fill never has to guess what colour its label is.
  * ------------------------------------------------------------------ */
 export const THEMES = {
   light: {
     key: "light",
-    card: "#FAF8F3",
-    cardEdge: "#E8E2D6",
-    panel: "#F4EFE5",
-    panelEdge: "#E8E2D6",
-    tile: "#F7F3EC",          // icon tiles: cream in both themes
-    ink: "#1B1A17",
-    text: "#5F5A51",
-    muted: "#8A8377",
-    faint: "#B9B2A6",
-    rule: "#EDE7DB",
-    accent: "#CC785C",
-    accentText: "#A9583E",
-    shadow: ["#5A5044", ".16"],
-    ramp: ["#1B1917", "#3D3A34", "#6C665C", "#9A917F", "#C6BBA6", "#E6DCC9", "#F7F3EC"],
+    card: "#FCFCFC",
+    cardEdge: "#DEDEDE",
+    panel: "#F1F1F1",
+    panelEdge: "#DEDEDE",
+    tile: "#F3F3F3",          // icon tiles: light in both themes
+    ink: "#121212",
+    text: "#4C4C4C",
+    muted: "#7A7A7A",
+    faint: "#ABABAB",
+    rule: "#E9E9E9",
+    accent: "#161616",
+    accentText: "#3F3F3F",
+    onAccent: "#FAFAFA",
+    accentEdge: "#000000",
+    shadow: ["#4A4A4A", ".16"],
+    ramp: ["#111111", "#333333", "#5C5C5C", "#878787", "#B0B0B0", "#D6D6D6", "#F2F2F2"],
     gamma: 1,
     desc: "pixel-art light",
   },
   dark: {
     key: "dark",
-    card: "#1C1A17",
-    cardEdge: "#34302A",
-    panel: "#221F1B",
-    panelEdge: "#34302A",
-    tile: "#F7F3EC",
-    ink: "#F4F1EA",
-    text: "#CFC9BE",
-    muted: "#8E8B82",
-    faint: "#6C665C",
-    rule: "#2E2A25",
-    accent: "#CC785C",
-    accentText: "#E5A183",
+    card: "#171717",
+    cardEdge: "#333333",
+    panel: "#1E1E1E",
+    panelEdge: "#333333",
+    tile: "#F2F2F2",
+    ink: "#F4F4F4",
+    text: "#C6C6C6",
+    muted: "#8A8A8A",
+    faint: "#646464",
+    rule: "#292929",
+    accent: "#EDEDED",
+    accentText: "#BDBDBD",
+    onAccent: "#141414",
+    accentEdge: "#C4C4C4",
     shadow: ["#000000", ".40"],
-    ramp: ["#141312", "#2E2A25", "#4C453C", "#776E60", "#9E937E", "#BFB4A0", "#D8CEBC"],
+    ramp: ["#0E0E0E", "#242424", "#3F3F3F", "#636363", "#878787", "#ABABAB", "#CFCFCF"],
     gamma: 1.3,
     desc: "pixel-art dark",
   },

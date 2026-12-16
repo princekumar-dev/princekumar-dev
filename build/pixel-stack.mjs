@@ -36,7 +36,6 @@ const ICON = 28;
 const GAP = 12;
 const ICONS_X = 148;
 
-const CAT_COLORS = ["#CC785C", "#8E8B82", "#8E8B82", "#8E8B82"];
 
 const textW = (s, size) => s.length * size * 0.62;
 
@@ -72,11 +71,11 @@ function stackBadge(x, y, t) {
     "................",
   ];
   const pal = {
-    B: "#8E8B82",
-    G: t.key === "dark" ? "#3A352E" : "#2B2823",
-    C: "#16181D",
-    R: "#CC785C",
-    Y: "#E5A183",
+    B: "#8B8B8B",
+    G: t.key === "dark" ? "#363636" : "#282828",
+    C: "#181818",
+    R: "#6E6E6E",
+    Y: "#ADADAD",
   };
   return (
     `<path d="${framePath(x, y, 52, 52, 1, 2)}" fill="${t.panelEdge}"/>` +
@@ -87,21 +86,21 @@ function stackBadge(x, y, t) {
 
 /* 6x6 colored pixel category icons */
 const CAT_ICONS = [
-  { rows: ["RRRRRR", "R....R", "R.CC.R", "R....R", "RRRRRR", "......"], pal: { R: "#CC785C", C: "#E5A183" } },
-  { rows: ["GGGGGG", "G.YY.G", "GGGGGG", "......", "GGGGGG", "G.YY.G"], pal: { G: "#8E8B82", Y: "#E5A183" } },
-  { rows: [".BBBB.", "BCCCCB", "BBBBBB", "BCCCCB", ".BBBB.", "......"], pal: { B: "#8E8B82", C: "#D8CEBC" } },
-  { rows: ["..YY..", ".YYYY.", "YY..YY", "YY..YY", ".YYYY.", "..YY.."], pal: { Y: "#8E8B82" } },
+  { rows: ["RRRRRR", "R....R", "R.CC.R", "R....R", "RRRRRR", "......"], pal: { R: "#6E6E6E", C: "#ADADAD" } },
+  { rows: ["GGGGGG", "G.YY.G", "GGGGGG", "......", "GGGGGG", "G.YY.G"], pal: { G: "#8B8B8B", Y: "#ADADAD" } },
+  { rows: [".BBBB.", "BCCCCB", "BBBBBB", "BCCCCB", ".BBBB.", "......"], pal: { B: "#8B8B8B", C: "#CFCFCF" } },
+  { rows: ["..YY..", ".YYYY.", "YY..YY", "YY..YY", ".YYYY.", "..YY.."], pal: { Y: "#8B8B8B" } },
 ];
 
 const { icons: PIXEL_ICONS } = JSON.parse(readFileSync(join(HERE, "pixel-icons.json"), "utf8"));
 
 /* 16x16 pixel-art REST APIs `< >` glyph */
 const REST_PIXEL_ICON = {
-  "#403B33": [
+  "#3B3B3B": [
     [5, 4], [4, 5], [3, 6], [2, 7], [2, 8], [3, 9], [4, 10], [5, 11],
     [10, 4], [11, 5], [12, 6], [13, 7], [13, 8], [12, 9], [11, 10], [10, 11],
   ],
-  "#CC785C": [[8, 5], [8, 6], [7, 7], [7, 8], [7, 9], [6, 10], [6, 11]],
+  "#6E6E6E": [[8, 5], [8, 6], [7, 7], [7, 8], [7, 9], [6, 10], [6, 11]],
 };
 
 function renderPixelIcon(byCol, x0, y0, cell = 2) {
@@ -116,7 +115,7 @@ function renderPixelIcon(byCol, x0, y0, cell = 2) {
 let t;
 
 function row(group, y0, idx) {
-  const col = CAT_COLORS[idx % CAT_COLORS.length];
+  const col = idx === 0 ? t.accent : t.muted;
   const icon = CAT_ICONS[idx % CAT_ICONS.length];
   const out = [
     panelBox(t, PANEL_X, y0, PANEL_W, PANEL_H),

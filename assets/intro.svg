@@ -19,36 +19,36 @@
       @media (prefers-reduced-motion:reduce){.tw{animation:none}}
   </style>
   <path d="M4,3L862,3L863,3L863,4L864,4L864,5L864,102L863,102L863,103L862,103L862,104L4,104L3,104L3,103L2,103L2,102L2,5L3,5L3,4L4,4L4,3Z" fill="#000000" opacity=".40"/>
-  <path d="M2,0L860,0L861,0L861,1L862,1L862,2L862,99L861,99L861,100L860,100L860,101L2,101L1,101L1,100L0,100L0,99L0,2L1,2L1,1L2,1L2,0Z" fill="#34302A"/>
-  <path d="M4,2L858,2L859,2L859,3L860,3L860,4L860,97L859,97L859,98L858,98L858,99L4,99L3,99L3,98L2,98L2,97L2,4L3,4L3,3L4,3L4,2Z" fill="#1C1A17"/>
+  <path d="M2,0L860,0L861,0L861,1L862,1L862,2L862,99L861,99L861,100L860,100L860,101L2,101L1,101L1,100L0,100L0,99L0,2L1,2L1,1L2,1L2,0Z" fill="#333333"/>
+  <path d="M4,2L858,2L859,2L859,3L860,3L860,4L860,97L859,97L859,98L858,98L858,99L4,99L3,99L3,98L2,98L2,97L2,4L3,4L3,3L4,3L4,2Z" fill="#171717"/>
 
   <!-- Terminal title bar -->
-  <rect x="4" y="4" width="854" height="22" fill="#221F1B"/>
-  <rect x="4" y="25" width="854" height="1" fill="#34302A"/>
-  <rect x="14" y="12" width="6" height="6" fill="#CC785C"/>
-  <rect x="24" y="12" width="6" height="6" fill="#8E8B82" opacity="0.65"/>
-  <rect x="34" y="12" width="6" height="6" fill="#6C665C" opacity="0.75"/>
-  <text class="k" x="50" y="18.5" font-size="9" letter-spacing="0.8" fill="#8E8B82">prince@dev:~/portfolio — zsh</text>
-  <text class="k" x="846" y="18.5" text-anchor="end" font-size="8.5" letter-spacing="0.8" fill="#E5A183">[ BOOT OK ]</text>
+  <rect x="4" y="4" width="854" height="22" fill="#1E1E1E"/>
+  <rect x="4" y="25" width="854" height="1" fill="#333333"/>
+  <rect x="14" y="12" width="6" height="6" fill="#EDEDED"/>
+  <rect x="24" y="12" width="6" height="6" fill="#8A8A8A" opacity="0.65"/>
+  <rect x="34" y="12" width="6" height="6" fill="#646464" opacity="0.75"/>
+  <text class="k" x="50" y="18.5" font-size="9" letter-spacing="0.8" fill="#8A8A8A">prince@dev:~/portfolio — zsh</text>
+  <text class="k" x="846" y="18.5" text-anchor="end" font-size="8.5" letter-spacing="0.8" fill="#BDBDBD">[ BOOT OK ]</text>
 
   <!-- Line 1: command typed -->
   <g clip-path="url(#in-l1-dark)">
-    <text class="k" x="18" y="48" font-size="10" fill="#E5A183">$&gt;</text>
-    <text class="b" x="38" y="48" font-size="13" fill="#F4F1EA">./init-profile.sh --user="Prince R" --theme=pixel-mono</text>
+    <text class="k" x="18" y="48" font-size="10" fill="#BDBDBD">$&gt;</text>
+    <text class="b" x="38" y="48" font-size="13" fill="#F4F4F4">./init-profile.sh --user="Prince R" --theme=pixel-mono</text>
   </g>
 
   <!-- Line 2: modules loaded -->
   <g clip-path="url(#in-l2-dark)">
-    <text class="k" x="18" y="69" font-size="9.5" fill="#CC785C">[OK]</text>
-    <text class="b" x="52" y="69" font-size="12.5" fill="#CFC9BE">loaded avatar_92x100.px · modules: [about, projects, stack, exp, analytics]</text>
+    <text class="k" x="18" y="69" font-size="9.5" fill="#EDEDED">[OK]</text>
+    <text class="b" x="52" y="69" font-size="12.5" fill="#C6C6C6">loaded avatar_92x100.px · modules: [about, projects, stack, exp, analytics]</text>
   </g>
 
   <!-- Line 3: ready + cursor -->
   <g clip-path="url(#in-l3-dark)">
-    <text class="k" x="18" y="90" font-size="9.5" fill="#CC785C">[READY]</text>
-    <text class="b" x="76" y="90" font-size="12.5" fill="#8E8B82">streaming interactive portfolio below...</text>
+    <text class="k" x="18" y="90" font-size="9.5" fill="#EDEDED">[READY]</text>
+    <text class="b" x="76" y="90" font-size="12.5" fill="#8A8A8A">streaming interactive portfolio below...</text>
   </g>
-  <rect x="328" y="80" width="7" height="11" fill="#CC785C" class="px" style="animation-delay:1.95s">
+  <rect x="328" y="80" width="7" height="11" fill="#EDEDED" class="px" style="animation-delay:1.95s">
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 </svg>

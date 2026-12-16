@@ -48,8 +48,8 @@
 
 <!-- about:begin -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about.svg?v=3" />
-  <img src="./assets/about.light.svg?v=3" width="100%" alt="I’m Prince R — third-year B.Tech, Artificial Intelligence &amp; Data Science. I build full-stack web apps end to end, and increasingly wire LLMs and real data into things people can actually use. Most of what’s below started as coursework or a hackathon build — and refused to stay a demo." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about.svg" />
+  <img src="./assets/about.light.svg" width="100%" alt="I’m Prince R — third-year B.Tech, Artificial Intelligence &amp; Data Science. I build full-stack web apps end to end, and increasingly wire LLMs and real data into things people can actually use. Most of what’s below started as coursework or a hackathon build — and refused to stay a demo." />
 </picture>
 <!-- about:end -->
 
@@ -58,17 +58,16 @@
 <img src="./assets/divider.svg?v=3" width="100%" alt="" aria-hidden="true" />
 
 <!-- projects:begin -->
-<span id="projects"></span>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-projects.svg?v=7" />
-  <img src="./assets/sec-projects.light.svg?v=7" width="100%" alt="02 · FEATURED PROJECTS — Things I built for campus and beyond — five of them live." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-projects.svg" />
+  <img src="./assets/sec-projects.light.svg" width="100%" alt="04 · FEATURED PROJECTS — Things I built for campus and beyond — five of them live." />
 </picture>
 
 <div align="center">
 
-  <a href="https://msec-campusserve.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/campus-serve.svg?v=4" /><img src="./assets/projects/campus-serve.light.svg?v=4" width="32%" alt="Campus Serve — campus maintenance, procurement and operations platform" /></picture></a> <a href="https://msec-academics.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-academics.svg?v=7" /><img src="./assets/projects/msec-academics.light.svg?v=7" width="32%" alt="MSEC Academics — academic management system for marksheets and reports" /></picture></a> <a href="https://msec-connect.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-connect.svg?v=7" /><img src="./assets/projects/msec-connect.light.svg?v=7" width="32%" alt="MSEC Connect — venue booking for seminar halls and auditoriums" /></picture></a>
+  <a href="https://msec-campusserve.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/campus-serve.svg" /><img src="./assets/projects/campus-serve.light.svg" width="32%" alt="Campus Serve — campus maintenance, procurement and operations platform" /></picture></a> <a href="https://msec-academics.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-academics.svg" /><img src="./assets/projects/msec-academics.light.svg" width="32%" alt="MSEC Academics — academic management system for marksheets and reports" /></picture></a> <a href="https://msec-connect.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-connect.svg" /><img src="./assets/projects/msec-connect.light.svg" width="32%" alt="MSEC Connect — venue booking for seminar halls and auditoriums" /></picture></a>
 
-  <a href="https://msec-notify.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-notify.svg?v=7" /><img src="./assets/projects/msec-notify.light.svg?v=7" width="32%" alt="MSEC Notify — leave and late-attendance parent alert system" /></picture></a> <a href="https://github.com/princekumar-dev/Logipilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/logipilot.svg?v=4" /><img src="./assets/projects/logipilot.light.svg?v=4" width="32%" alt="LogiPilot — AI logistics platform for delay prediction and route optimisation" /></picture></a> <a href="https://busy-bot-eight.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/busybot.svg?v=4" /><img src="./assets/projects/busybot.light.svg?v=4" width="32%" alt="BusyBot — AI auto-reply assistant" /></picture></a>
+  <a href="https://msec-notify.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/msec-notify.svg" /><img src="./assets/projects/msec-notify.light.svg" width="32%" alt="MSEC Notify — leave and late-attendance parent alert system" /></picture></a> <a href="https://github.com/princekumar-dev/Logipilot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/logipilot.svg" /><img src="./assets/projects/logipilot.light.svg" width="32%" alt="LogiPilot — AI logistics platform for delay prediction and route optimisation" /></picture></a> <a href="https://busy-bot-eight.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/busybot.svg" /><img src="./assets/projects/busybot.light.svg" width="32%" alt="BusyBot — AI auto-reply assistant" /></picture></a>
 
 </div>
 <!-- projects:end -->
@@ -87,8 +86,8 @@
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg?v=3" />
-    <img src="./assets/stack.light.svg?v=3" width="760" alt="FRONTEND: React, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Next.js. BACKEND: Node.js, Express, Python, Java, REST APIs. DATABASES: MongoDB, PostgreSQL, MySQL, Firebase. TOOLS: Git, GitHub, Docker, Linux, AWS" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg" />
+    <img src="./assets/stack.light.svg" width="640" alt="FRONTEND: React, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS, Next.js. BACKEND: Node.js, Express, Python, Java, REST APIs. DATABASES: MongoDB, PostgreSQL, MySQL, Firebase. TOOLS: Git, GitHub, Docker, Linux, AWS" />
   </picture>
 
 </div>
@@ -108,8 +107,8 @@
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg?v=3" />
-    <img src="./assets/experience.light.svg?v=3" width="100%" alt="Experience timeline — President at Microsoft AI Club (2026 — Present); AI &amp; Machine Learning Intern at Elevate Labs (May — Jul 2026); AI &amp; Data Science Intern at Zeptoware Systems (Jun 2026); Web Development Intern at Empower Software Hub (Jul — Aug 2025)" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg" />
+    <img src="./assets/experience.light.svg" width="100%" alt="Experience timeline — President at Microsoft AI Club (2026 — Present); AI &amp; Machine Learning Intern at Elevate Labs (May — Jul 2026); AI &amp; Data Science Intern at Zeptoware Systems (Jun 2026); Web Development Intern at Empower Software Hub (Jul — Aug 2025)" />
   </picture>
 
 </div>

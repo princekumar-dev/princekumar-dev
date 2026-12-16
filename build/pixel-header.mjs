@@ -1,9 +1,9 @@
 /* The pixel banner: assets/header.svg (dark) + assets/header.light.svg.
  *
- * High-resolution (92x100) colored pixel-art portrait on the left with
- * theme-aware studio backdrop (warm cream-peach in light, deep obsidian
- * with subtle terracotta rim-glow in dark), and PRINCE R assembling from
- * scattered pixels on the right, framed with pixel-stepped staircase chips.
+ * High-resolution (92x100) greyscale pixel-art portrait on the left with
+ * theme-aware studio backdrop (neutral light in light, deep near-black with
+ * a soft rim-glow in dark), and PRINCE R assembling from scattered pixels
+ * on the right, framed with pixel-stepped staircase chips.
  *
  *   python build/pixelate.py
  *   node build/pixel-header.mjs
@@ -33,56 +33,58 @@ const { photo, name } = JSON.parse(readFileSync(GRID, "utf8"));
 
 const THEMES = {
   dark: {
-    bg: ["#151412", "#1C1A17", "#141311"],
-    page: "#181715",
-    name: "#F4F1EA",
-    ink: "#CFC9BE",
-    muted: "#8E8B82",
-    hair: "#3A352E",
-    lit: "#CC785C",
-    litHi: "#E5A183",
-    ember: [".28", ".08"],
-    emberWarm: ".08",
-    chipFill: "#221F1B",
-    chipEdge: "#3B352E",
+    bg: ["#121212", "#191919", "#111111"],
+    page: "#141414",
+    name: "#F4F4F4",
+    ink: "#C8C8C8",
+    muted: "#8E8E8E",
+    hair: "#3A3A3A",
+    lit: "#EDEDED",
+    litHi: "#FFFFFF",
+    glow: "#EDEDED",
+    ember: [".24", ".07"],
+    emberWarm: ".07",
+    chipFill: "#1E1E1E",
+    chipEdge: "#3A3A3A",
     stroke: ["#FFFFFF", ".09"],
-    frame: ["#3E3830", "1"],
+    frame: ["#3A3A3A", "1"],
     grain: ".025",
     border: ["#FFFFFF", ".085"],
     // Zone palettes: 0=bg, 1=hair/glasses, 2=skin, 3=shirt
-    bgInner: "#2B221C",
-    bgOuter: "#171513",
-    hairRamp: ["#100E0C", "#1E1916", "#312923"],
-    skinRamp: ["#543224", "#7E4E38", "#AA6D4F", "#CE8E6A", "#E9AF89"],
-    shirtRamp: ["#6E665C", "#9A9083", "#C9C0B3"],
+    bgInner: "#232323",
+    bgOuter: "#141414",
+    hairRamp: ["#0E0E0E", "#1A1A1A", "#2A2A2A"],
+    skinRamp: ["#383838", "#575757", "#787878", "#999999", "#B9B9B9"],
+    shirtRamp: ["#676767", "#919191", "#C1C1C1"],
     desc:
-      "Warm dark banner: a high-resolution colored pixel-art portrait on the left and PRINCE R assembling " +
+      "Monochrome dark banner: a high-resolution greyscale pixel-art portrait on the left and PRINCE R assembling " +
       "from scattered pixels on the right, above the eyebrow, tagline and pixel stack chips",
   },
   light: {
-    bg: ["#F7F3EC", "#FAF9F5", "#F2EDE4"],
-    page: "#FAF9F5",
-    name: "#141413",
-    ink: "#3D3D3A",
-    muted: "#6C6A64",
-    hair: "#DCD2C0",
-    lit: "#CC785C",
-    litHi: "#A9583E",
-    ember: [".16", ".05"],
-    emberWarm: ".06",
-    chipFill: "#F5F0E6",
-    chipEdge: "#DFD6C7",
-    stroke: ["#141413", ".10"],
-    frame: ["#D7CEBE", "1"],
+    bg: ["#F4F4F4", "#FAFAFA", "#EDEDED"],
+    page: "#F9F9F9",
+    name: "#111111",
+    ink: "#3D3D3D",
+    muted: "#6A6A6A",
+    hair: "#D6D6D6",
+    lit: "#161616",
+    litHi: "#000000",
+    glow: "#9A9A9A",
+    ember: [".10", ".04"],
+    emberWarm: ".05",
+    chipFill: "#F1F1F1",
+    chipEdge: "#DCDCDC",
+    stroke: ["#141414", ".10"],
+    frame: ["#D0D0D0", "1"],
     grain: ".03",
-    border: ["#141413", ".10"],
-    bgInner: "#EFE1CE",
-    bgOuter: "#F7F2E9",
-    hairRamp: ["#161311", "#26201C", "#3A312A"],
-    skinRamp: ["#563425", "#81503A", "#AD7051", "#D1916D", "#ECB38D"],
-    shirtRamp: ["#C2B8A9", "#DFD7C9", "#F5F1E9"],
+    border: ["#141414", ".10"],
+    bgInner: "#E5E5E5",
+    bgOuter: "#F4F4F4",
+    hairRamp: ["#131313", "#212121", "#323232"],
+    skinRamp: ["#3A3A3A", "#595959", "#7B7B7B", "#9C9C9C", "#BCBCBC"],
+    shirtRamp: ["#B9B9B9", "#D8D8D8", "#F1F1F1"],
     desc:
-      "Warm cream banner: a high-resolution colored pixel-art portrait on the left and PRINCE R assembling " +
+      "Monochrome light banner: a high-resolution greyscale pixel-art portrait on the left and PRINCE R assembling " +
       "from scattered pixels on the right, above the eyebrow, tagline and pixel stack chips",
   },
 };
@@ -264,15 +266,15 @@ function build(theme) {
 
     <radialGradient id="ember" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
                     gradientTransform="translate(948 208) scale(330 300)">
-      <stop offset="0"   stop-color="${T.lit}" stop-opacity="${e0}"/>
-      <stop offset=".46" stop-color="${T.lit}" stop-opacity="${e1}"/>
-      <stop offset="1"   stop-color="${T.lit}" stop-opacity="0"/>
+      <stop offset="0"   stop-color="${T.glow}" stop-opacity="${e0}"/>
+      <stop offset=".46" stop-color="${T.glow}" stop-opacity="${e1}"/>
+      <stop offset="1"   stop-color="${T.glow}" stop-opacity="0"/>
     </radialGradient>
 
     <radialGradient id="emberWarm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
                     gradientTransform="translate(300 380) scale(420 210)">
-      <stop offset="0"   stop-color="#E8A55A" stop-opacity="${T.emberWarm}"/>
-      <stop offset="1"   stop-color="#E8A55A" stop-opacity="0"/>
+      <stop offset="0"   stop-color="#AEAEAE" stop-opacity="${T.emberWarm}"/>
+      <stop offset="1"   stop-color="#AEAEAE" stop-opacity="0"/>
     </radialGradient>
 
     <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">

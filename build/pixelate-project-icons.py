@@ -18,6 +18,9 @@ GRID = 16
 def quantize_to_dict(im, strip_white=False):
     small = im.resize((GRID, GRID), Image.Resampling.LANCZOS)
     small = small.filter(ImageFilter.UnsharpMask(radius=0.8, percent=115, threshold=2))
+    # Greyscale first: project marks land on the same tonal ladder as the
+    # portrait and the stack logos instead of keeping their brand colours
+    small = small.convert("L").convert("RGB")
     q = small.quantize(colors=16, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
     raw_pal = q.getpalette()[: 16 * 3]
     pal = [(raw_pal[i * 3], raw_pal[i * 3 + 1], raw_pal[i * 3 + 2]) for i in range(16)]
