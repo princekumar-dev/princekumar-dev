@@ -1,49 +1,49 @@
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/intro.svg?v=8" />
-    <img src="./assets/intro.light.svg?v=8" width="100%" alt="PRINCEKUMAR-DEV / PROFILE — AI &amp; Data Science · Full-Stack Builder [ READY ]" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/intro.svg?v=9" />
+    <img src="./assets/intro.light.svg?v=9" width="100%" alt="PRINCEKUMAR-DEV / PROFILE — AI &amp; Data Science · Full-Stack Builder [ READY ]" />
   </picture>
 
   <p>
-    <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-about.svg?v=5" /><img src="./assets/nav-about.light.svg?v=5" height="24" alt="01 ABOUT" /></picture></a>
-    <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-projects.svg?v=5" /><img src="./assets/nav-projects.light.svg?v=5" height="24" alt="02 PROJECTS" /></picture></a>
-    <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-stack.svg?v=5" /><img src="./assets/nav-stack.light.svg?v=5" height="24" alt="03 STACK" /></picture></a>
-    <a href="#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-experience.svg?v=5" /><img src="./assets/nav-experience.light.svg?v=5" height="24" alt="04 EXPERIENCE" /></picture></a>
-    <a href="#analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-analytics.svg?v=5" /><img src="./assets/nav-analytics.light.svg?v=5" height="24" alt="05 ANALYTICS" /></picture></a>
-    <a href="#connect"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-connect.svg?v=7" /><img src="./assets/nav-connect.light.svg?v=7" height="24" alt="06 CONNECT" /></picture></a>
+    <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-about.svg?v=6" /><img src="./assets/nav-about.light.svg?v=6" height="24" alt="01 ABOUT" /></picture></a>
+    <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-projects.svg?v=6" /><img src="./assets/nav-projects.light.svg?v=6" height="24" alt="02 PROJECTS" /></picture></a>
+    <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-stack.svg?v=6" /><img src="./assets/nav-stack.light.svg?v=6" height="24" alt="03 STACK" /></picture></a>
+    <a href="#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-experience.svg?v=6" /><img src="./assets/nav-experience.light.svg?v=6" height="24" alt="04 EXPERIENCE" /></picture></a>
+    <a href="#analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-analytics.svg?v=6" /><img src="./assets/nav-analytics.light.svg?v=6" height="24" alt="05 ANALYTICS" /></picture></a>
+    <a href="#connect"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-connect.svg?v=8" /><img src="./assets/nav-connect.light.svg?v=8" height="24" alt="06 CONNECT" /></picture></a>
   </p>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg?v=6" />
-    <img src="./assets/header.light.svg?v=6" width="100%" alt="Prince R — third-year B.Tech student in Artificial Intelligence and Data Science" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg?v=7" />
+    <img src="./assets/header.light.svg?v=7" width="100%" alt="Prince R — third-year B.Tech student in Artificial Intelligence and Data Science" />
   </picture>
 
   <br/><br/>
 
   <p>
-    <a href="https://my-portfolio-077.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio.svg?v=3" /><img src="./assets/btn-portfolio.light.svg?v=3" height="32" alt="Portfolio" /></picture></a>
-    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin.svg?v=3" /><img src="./assets/btn-linkedin.light.svg?v=3" height="32" alt="LinkedIn" /></picture></a>
-    <a href="mailto:prince55833kumar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email.svg?v=3" /><img src="./assets/btn-email.light.svg?v=3" height="32" alt="Email" /></picture></a>
-    <a href="https://github.com/sponsors/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-sponsor.svg?v=3" /><img src="./assets/btn-sponsor.light.svg?v=3" height="32" alt="Sponsor" /></picture></a>
-    <a href="https://www.buymeacoffee.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-coffee.svg?v=3" /><img src="./assets/btn-coffee.light.svg?v=3" height="32" alt="Buy Me A Coffee" /></picture></a>
+    <a href="https://my-portfolio-077.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio.svg?v=4" /><img src="./assets/btn-portfolio.light.svg?v=4" height="32" alt="Portfolio" /></picture></a>
+    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin.svg?v=4" /><img src="./assets/btn-linkedin.light.svg?v=4" height="32" alt="LinkedIn" /></picture></a>
+    <a href="mailto:prince55833kumar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email.svg?v=4" /><img src="./assets/btn-email.light.svg?v=4" height="32" alt="Email" /></picture></a>
+    <a href="https://github.com/sponsors/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-sponsor.svg?v=4" /><img src="./assets/btn-sponsor.light.svg?v=4" height="32" alt="Sponsor" /></picture></a>
+    <a href="https://www.buymeacoffee.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-coffee.svg?v=4" /><img src="./assets/btn-coffee.light.svg?v=4" height="32" alt="Buy Me A Coffee" /></picture></a>
   </p>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/status.svg?v=7" />
-    <img src="./assets/status.light.svg?v=7" width="100%" alt="NOW: President @ Microsoft AI Club · Building LLM &amp; data apps · Open to 2026 internships" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/status.svg?v=8" />
+    <img src="./assets/status.light.svg?v=8" width="100%" alt="NOW: President @ Microsoft AI Club · Building LLM &amp; data apps · Open to 2026 internships" />
   </picture>
 
 </div>
 
 <br/>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" aria-hidden="true" />
+<img src="./assets/divider.svg?v=4" width="100%" alt="" aria-hidden="true" />
 
 <span id="about"></span>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-about.svg?v=7" />
-  <img src="./assets/sec-about.light.svg?v=7" width="100%" alt="01 · ABOUT — Third year, still curious, already shipping." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-about.svg?v=8" />
+  <img src="./assets/sec-about.light.svg?v=8" width="100%" alt="01 · ABOUT — Third year, still curious, already shipping." />
 </picture>
 
 <!-- about:begin -->
@@ -55,7 +55,7 @@
 
 <br/>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" aria-hidden="true" />
+<img src="./assets/divider.svg?v=4" width="100%" alt="" aria-hidden="true" />
 
 <!-- projects:begin -->
 <picture>
@@ -74,12 +74,12 @@
 
 <br/>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" aria-hidden="true" />
+<img src="./assets/divider.svg?v=4" width="100%" alt="" aria-hidden="true" />
 
 <span id="stack"></span>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack.svg?v=7" />
-  <img src="./assets/sec-stack.light.svg?v=7" width="100%" alt="03 · TECH STACK — What I'm learning on — chosen for shipping, not for resumes." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack.svg?v=8" />
+  <img src="./assets/sec-stack.light.svg?v=8" width="100%" alt="03 · TECH STACK — What I'm learning on — chosen for shipping, not for resumes." />
 </picture>
 
 <!-- stack:begin -->
@@ -95,12 +95,12 @@
 
 <br/>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" aria-hidden="true" />
+<img src="./assets/divider.svg?v=4" width="100%" alt="" aria-hidden="true" />
 
 <span id="experience"></span>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-experience.svg?v=7" />
-  <img src="./assets/sec-experience.light.svg?v=7" width="100%" alt="04 · EXPERIENCE — Four roles, three internships, one club — newest first." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-experience.svg?v=8" />
+  <img src="./assets/sec-experience.light.svg?v=8" width="100%" alt="04 · EXPERIENCE — Four roles, three internships, one club — newest first." />
 </picture>
 
 <!-- experience:begin -->
@@ -116,20 +116,20 @@
 
 <br/>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" aria-hidden="true" />
+<img src="./assets/divider.svg?v=4" width="100%" alt="" aria-hidden="true" />
 
 <span id="analytics"></span>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-analytics.svg?v=7" />
-  <img src="./assets/sec-analytics.light.svg?v=7" width="100%" alt="05 · GITHUB ANALYTICS — The graph doesn't lie." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-analytics.svg?v=8" />
+  <img src="./assets/sec-analytics.light.svg?v=8" width="100%" alt="05 · GITHUB ANALYTICS — The graph doesn't lie." />
 </picture>
 
 <!-- analytics:begin -->
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=6" />
-    <img src="./assets/analytics.light.svg?v=6" width="760" alt="GitHub analytics — 887 contributions across 95 active days, 868 commits, 46 repositories, and the last twelve months of activity peaking in August" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=7" />
+    <img src="./assets/analytics.light.svg?v=7" width="760" alt="GitHub analytics — 887 contributions across 95 active days, 868 commits, 46 repositories, and the last twelve months of activity peaking in August" />
   </picture>
 
 </div>
@@ -138,38 +138,38 @@
 <div align="center">
 
   <p>
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-followers.svg?v=5" /><img src="./assets/stat-followers.light.svg?v=5" height="26" alt="Followers 4" /></picture>
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-stars.svg?v=5" /><img src="./assets/stat-stars.light.svg?v=5" height="26" alt="Stars 8" /></picture>
-    <a href="https://github.com/princekumar-dev?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-opentowork.svg?v=5" /><img src="./assets/stat-opentowork.light.svg?v=5" height="26" alt="Open to work" /></picture></a>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-followers.svg?v=6" /><img src="./assets/stat-followers.light.svg?v=6" height="26" alt="Followers 4" /></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-stars.svg?v=6" /><img src="./assets/stat-stars.light.svg?v=6" height="26" alt="Stars 8" /></picture>
+    <a href="https://github.com/princekumar-dev?tab=followers"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-opentowork.svg?v=6" /><img src="./assets/stat-opentowork.light.svg?v=6" height="26" alt="Open to work" /></picture></a>
   </p>
 
 </div>
 
 <br/>
 
-<img src="./assets/divider.svg?v=3" width="100%" alt="" aria-hidden="true" />
+<img src="./assets/divider.svg?v=4" width="100%" alt="" aria-hidden="true" />
 
 <span id="connect"></span>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-connect.svg?v=7" />
-  <img src="./assets/sec-connect.light.svg?v=7" width="100%" alt="06 · LET'S CONNECT — Open to internships, collaborations, and strong opinions about tabs vs. spaces." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-connect.svg?v=8" />
+  <img src="./assets/sec-connect.light.svg?v=8" width="100%" alt="06 · LET'S CONNECT — Open to internships, collaborations, and strong opinions about tabs vs. spaces." />
 </picture>
 
 <div align="center">
 
   <a href="mailto:prince55833kumar@gmail.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect.svg?v=7" />
-      <img src="./assets/connect.light.svg?v=7" width="760" alt="Write to prince55833kumar@gmail.com — Open to internships and collaborations" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect.svg?v=8" />
+      <img src="./assets/connect.light.svg?v=8" width="760" alt="Write to prince55833kumar@gmail.com — Open to internships and collaborations" />
     </picture>
   </a>
 
   <p>
-    <a href="https://github.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github.svg?v=3" /><img src="./assets/btn-github.light.svg?v=3" height="32" alt="GitHub" /></picture></a>
-    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin.svg?v=3" /><img src="./assets/btn-linkedin.light.svg?v=3" height="32" alt="LinkedIn" /></picture></a>
-    <a href="https://instagram.com/prince_r_94"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram.svg?v=3" /><img src="./assets/btn-instagram.light.svg?v=3" height="32" alt="Instagram" /></picture></a>
-    <a href="mailto:prince55833kumar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email.svg?v=3" /><img src="./assets/btn-email.light.svg?v=3" height="32" alt="Email" /></picture></a>
-    <a href="https://www.buymeacoffee.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-buymeacoffee.svg?v=3" /><img src="./assets/btn-buymeacoffee.light.svg?v=3" height="32" alt="Buy Me A Coffee" /></picture></a>
+    <a href="https://github.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github.svg?v=4" /><img src="./assets/btn-github.light.svg?v=4" height="32" alt="GitHub" /></picture></a>
+    <a href="https://www.linkedin.com/in/prince-r-b9685130b/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin.svg?v=4" /><img src="./assets/btn-linkedin.light.svg?v=4" height="32" alt="LinkedIn" /></picture></a>
+    <a href="https://instagram.com/prince_r_94"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram.svg?v=4" /><img src="./assets/btn-instagram.light.svg?v=4" height="32" alt="Instagram" /></picture></a>
+    <a href="mailto:prince55833kumar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email.svg?v=4" /><img src="./assets/btn-email.light.svg?v=4" height="32" alt="Email" /></picture></a>
+    <a href="https://www.buymeacoffee.com/princekumar-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-buymeacoffee.svg?v=4" /><img src="./assets/btn-buymeacoffee.light.svg?v=4" height="32" alt="Buy Me A Coffee" /></picture></a>
   </p>
 
 </div>

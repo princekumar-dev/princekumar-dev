@@ -276,8 +276,8 @@ spliceREADME(
   `<!-- analytics:begin -->\n` +
     `<div align="center">\n\n` +
     `  <picture>\n` +
-    `    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=6" />\n` +
-    `    <img src="./assets/analytics.light.svg?v=6" width="760" alt="${esc(ANALYTICS.alt)}" />\n` +
+    `    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=7" />\n` +
+    `    <img src="./assets/analytics.light.svg?v=7" width="760" alt="${esc(ANALYTICS.alt)}" />\n` +
     `  </picture>\n\n` +
     `</div>\n` +
     `<!-- analytics:end -->`,
